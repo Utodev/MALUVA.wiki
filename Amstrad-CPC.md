@@ -1,5 +1,6 @@
-# CPC 3" y CPC M4
+# Amstrad CPC
 
+El extern para Amstrad CPC funciona tanto con disquetes de 3" como con la expansión M4.
 
 Para CPC, debéis generar un fichero BIN como de costumbre. Después basta con colocar ese .BIN en la misma carpeta que los gráficos (en el caso de M4). Las herramientas MALUVA incluyen un sustituto de la herramienta MCRF para CP/M necesaria para esto, por si queréis utilizarla por comodidad.
 
