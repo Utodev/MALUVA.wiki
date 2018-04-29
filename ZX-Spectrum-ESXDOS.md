@@ -4,7 +4,7 @@
 Para ESXDOS, debéis generar un fichero .TAP como si fuérais a generar para cinta. Después basta con colocar ese .TAP en la misma carpeta que los gráficos.
 
 
-# Función 0 : Cargar Gráfico Raster =
+# Función 0 : Cargar Gráfico Raster
 
 Esta función carga un gráfico raster sin comprimir de una altura variable en la pantalla. Los gráficos raster son generados por la herramienta SC2DAAD que está incluida en MALUVA. Para que se carguen por parte del EXTERN tiene que tener la extensión ZXS y tener tres cifras para el número. Por ejemplo la localidad 12 debería tener un gráfico llamado 012.ZXS
 
