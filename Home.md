@@ -1,3 +1,5 @@
+![English](http://www.ngpaws.com/wikires/english.gif) [Click here for english documentation](Start).
+
 
 Maluva soporta distintas funciones, que dependen de la plataforma de destino. El objetivo es tener disponible MALUVA para ZX Spectrum (disco +3), ZX Spectrum (ESXDOS), Amstrad CPC (disquete y M4), Amstrad CPC (M4) y MSX (cartucho). Por el momento solo está disponible para ZX Spectrum (ESXDOS) y Amstrad CPC (ambas en estado de beta), por lo que algunas cosas podrían cambiar.
 
