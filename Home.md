@@ -19,7 +19,6 @@ Es importante, absolutamente necesario, que se coloque como lo primero que haya 
 
 ## FUNCIONES POR PLATAFORMA
 
-* [[ZX Spectrum ESXDOS]]
 
 Las llamadas a MALUVA se hacen mediante el condacto EXTERN, que tiene dos parámetros. Usaremos el segundo para indicar la función y el primero si es necesario para indicarle a la función en concreto un parámetro adicional.
 
@@ -31,30 +30,11 @@ Si una función no necesitara parámetro adicional hay que ponerlo de todos modo
 
 Algunos autores que sepan programar se preguntarán por qué esto va así y no al reves (primero la función y luego el parámetro), la respuesta es que DAAD permite indirección solo en el primer parámetro, y como se verá más adelante para algunos usos disponer de indirección es esencial.
 
+* [[ZX Spectrum ESXDOS]]
+* [[Amstrad CPC]]
+* [[MSX]]
+* [[ZX Spectrum +3DOS]]
 
-# CPC 3" y CPC M4
-
-
-Para CPC, debéis generar un fichero BIN como de costumbre. Después basta con colocar ese .BIN en la misma carpeta que los gráficos (en el caso de M4). Las herramientas MALUVA incluyen un sustituto de la herramienta MCRF para CP/M necesaria para esto, por si queréis utilizarla por comodidad.
-
-= Función 0 : Cargar Gráfico Raster =
-
-Esta función carga un gráfico raster sin comprimir de una altura variable en la pantalla. Los gráficos raster son generados por la herramienta SC2DAAD que está incluida en MALUVA, deben tener la extensión "CPC", y el número debe tener 3 cifras. Por ejemplo el gráfico de la localidad 12 sería 012.CPC.
-
-Parámetros: se pasará como segundo parámetro el número de gráfico a cargar, por ejemplo "EXTERN 12 0" cargará el gráfico 012.CPC, y "EXTERN [Player] 0" cargará el gráfico de la localidad donde está el jugador. Esta última llamada es especialmente útil para reemplazar en el fichero SCE la llamada "PICTURE [Player]" y así hacer que los gráficos vectoriales no salgan y en su lugar salgan los raster.
-
-Notese que no hay problema en crear un gráfico con el número de una localidad que no existe, por ejemplo 137.CPC en una aventura con solo 12 localidades. Esos gráficos pueden usarse para ser mostrados a voluntad cuando se quiera (EXTERN 0 137).
-
-# MSX
-
-
-[Pendiente]
-
-
-# +3DOS
-
-
-[Pendiente]
 
 
 SC2DAAD
