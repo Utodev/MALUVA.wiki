@@ -31,10 +31,10 @@ So an extern call would be like this:
 
 If a given function does not require any parameter you have to put it anyway (just place a "0" there).
 
-* [[ZX Spectrum ESXDOS EN]]
-* [[Amstrad CPC EN]]
-* [[MSX EN]]
-* [[ZX Spectrum +3DOS EN]]
+* [[ZX Spectrum ESXDOS English]]
+* [[Amstrad CPC English]]
+* [[MSX English]]
+* [[ZX Spectrum +3DOS English]]
 
 ## SC2DAAD
 
