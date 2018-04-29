@@ -1,4 +1,3 @@
-# Amstrad CPC
 
 El extern para Amstrad CPC funciona tanto con disquetes de 3" como con la expansión M4.
 
