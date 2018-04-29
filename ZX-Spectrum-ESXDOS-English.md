@@ -10,11 +10,11 @@ Parameters: as first parameter, the number of image to load. For instance "EXTER
 There is no problem in creating a picture with a number whose location does not exist in your game, for instance 137.ZXS in a game with just 12 locations. You can just show those pictures at will later in the game (EXTERN 0 137).
 
 
-## Función 1: Grabar partida 
+## Function 1: Save game
 
-Esta función tiene un parámetro adicional irrelevante (poner cualquier cosa), y permite grabar la partida en disco. Se llamaría con "EXTERN 0 1" y lo ideal es sustituir en nuestro fichero SCE el condacto SAVE por la misma. Si por cualquier razón no puede escribir el fichero (por ejemplo que el disco esté lleno o que se haya retirado el mismo) mostrará el mensaje del sistema 57 (error de E/S).
+The first paremeter on this call is irrelvant, just put anything there ("0" would do it). You call this function by adding  "EXTERN 0 1" to your SCE file, and best way to do it is replacing SAVE condact. If when saving game an error occurs, system message #57 would be shown.
 
-## Función 2: Cargar partida
+## Function 2: Load game
 
-Esta función tiene un parámetro adicional irrelevante (poner cualquier cosa), y permite cargar la partida desde disco. Se llamaría con "EXTERN 0 2" y lo ideal es sustituir en nuestro fichero SCE el condacto LOAD por la misma. Si por cualquier razón no puede leer el fichero (por ejemplo que no exista o que se haya retirado el disco) mostrará el mensaje del sistema 57 (error de E/S).
+Opposite to previous one, is called with "EXTERN 0 2" and best way to use it is replacing LOAD condact in your game SCE file. Any error while loading will also show system message #57.
 
