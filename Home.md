@@ -1,7 +1,7 @@
-# MODO DE USO
-
 
 Maluva soporta distintas funciones, que dependen de la plataforma de destino. El objetivo es tener disponible MALUVA para ZX Spectrum (disco +3), ZX Spectrum (ESXDOS), Amstrad CPC (disquete y M4), Amstrad CPC (M4) y MSX (cartucho). Por el momento solo está disponible para ZX Spectrum (ESXDOS) y Amstrad CPC (ambas en estado de beta), por lo que algunas cosas podrían cambiar.
+
+No todas las plataformas tienen las mismas funciones. Por ejemplo la versión para ESXDOS de MALUVA añade las funciones da cargar y grabar partida porque de otro modo se grabaría en cinta, pero la versión de CPC no las necesita porque DAAD ya es capaz de grabar en disco en CPC.
 
 ## INCLUSION EN EL CÓDIGO FUENTE
 
@@ -19,7 +19,6 @@ Es importante, absolutamente necesario, que se coloque como lo primero que haya 
 
 ## FUNCIONES POR PLATAFORMA
 
-
 Las llamadas a MALUVA se hacen mediante el condacto EXTERN, que tiene dos parámetros. Usaremos el segundo para indicar la función y el primero si es necesario para indicarle a la función en concreto un parámetro adicional.
 
 Así una llamade EXTERN sería así:
@@ -35,10 +34,8 @@ Algunos autores que sepan programar se preguntarán por qué esto va así y no a
 * [[MSX]]
 * [[ZX Spectrum +3DOS]]
 
+## SC2DAAD
 
-
-SC2DAAD
-=======
 
 SC2DAAD es un conversor pensado para convertir de distintos tipos de gráfico de ordenadores de 8 bit, a un formato propio para cada plataforma, que está pensado para ser cargado fácil desde cada una. 
 
