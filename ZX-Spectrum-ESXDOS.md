@@ -1,6 +1,3 @@
-# ESXDOS
-
-
 Para ESXDOS, debéis generar un fichero .TAP como si fuérais a generar para cinta. Después basta con colocar ese .TAP en la misma carpeta que los gráficos.
 
 
