@@ -33,7 +33,7 @@ Algunos autores que sepan programar se preguntarán por qué esto va así y no a
 
 * [[ZX Spectrum ESXDOS]]
 * [[Amstrad CPC]]
-* [[MSX]]
+* [[MSX MSXDOS]]
 * [[ZX Spectrum +3DOS]]
 
 ## SC2DAAD
