@@ -33,15 +33,16 @@ If a given function does not require any parameter you have to put it anyway (ju
 
 * [[ZX Spectrum ESXDOS English]]
 * [[Amstrad CPC English]]
-* [[MSX English]]
+* [[MSX MSXDOS English]]
 * [[ZX Spectrum +3DOS English]]
+* [[ZX Spectrum Dandanator English]]
 
 ## SC2DAAD
 
 
 SC2DAAD is a converter from several 8 bit computer graphic format to the format used by MALUVA, which also differs per platform. 
 
-SC2DAAD converts right now from Spectrum .SCR to .ZXS for DAAD, and from .SCR/.PAL (de CPCImgConv) from CPC, to .CPC for DAAD.
+SC2DAAD converts right now from Spectrum .SCR to .ZXS for DAAD, from .SCR/.PAL (from CPCImgConv) from CPC, to .CPC for DAAD, and for MSX .SC2 to .MS2.
 
 The online distribution includes only Windows binaries for SC2DAAD, but it's source is easy to compile, just downloads Free pascal (fpc) or Lazarus and run
 
