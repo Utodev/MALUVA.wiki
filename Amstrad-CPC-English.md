@@ -14,5 +14,5 @@ This function loads an uncompressed raster image with a variable height on scree
 
 Parameters: as first parameter, the number of image to load. For instance "EXTERN 12 0" load 012.ZXS, and "EXTERN [Player] 0" loads image whose name is the number of the curren player location. This last call is very handy to replace "PICTURE [Player]" in your source code, so instead of vectorial graphics, raster images are loaded.
 
-There is no problem in creating a picture with a number whose location does not exist in your game, for instance 137.ZXS in a game with just 12 locations. You can just show those pictures at will later in the game (EXTERN 0 137).
+There is no problem in creating a picture with a number whose location does not exist in your game, for instance 137.ZXS in a game with just 12 locations. You can just show those pictures at will later in the game (EXTERN 137 0).
 
