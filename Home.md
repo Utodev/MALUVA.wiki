@@ -1,7 +1,7 @@
 ![English](http://www.ngpaws.com/wikires/english.gif) [Click here for english documentation](Start).
 
 
-Maluva soporta distintas funciones, que dependen de la plataforma de destino. El objetivo es tener disponible MALUVA para ZX Spectrum (disco +3), ZX Spectrum (ESXDOS), Amstrad CPC (disquete y M4), Amstrad CPC (M4) y MSX (cartucho). Por el momento solo está disponible para ZX Spectrum (ESXDOS) y Amstrad CPC (ambas en estado de beta), por lo que algunas cosas podrían cambiar.
+Maluva soporta distintas funciones, que dependen de la plataforma de destino. Por el momento está disponible para ZX Spectrum (ESXDOS), Amstrad CPC (disquete y interfaz M4), y MSX disquete (MSXDOS 1.0).
 
 No todas las plataformas tienen las mismas funciones. Por ejemplo la versión para ESXDOS de MALUVA añade las funciones da cargar y grabar partida porque de otro modo se grabaría en cinta, pero la versión de CPC no las necesita porque DAAD ya es capaz de grabar en disco en CPC.
 
