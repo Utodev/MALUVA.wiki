@@ -1,5 +1,5 @@
 
-Maluva supports several functions depending on target platfom. Our commitment is making MALUVA portable to ZX Spectrum (+3DOS), ZX Spectrum(ESXDOS), Amstrad CPC (AMSDOS and M4) and MSX (cart).For the time being is only avaliable for ZX Spectrum (ESXDOS) and  Amstrad CPC.
+Maluva supports several functions depending on target platfom. It is avaliable for ZX Spectrum (ESXDOS), Amstrad CPC (real disk and M4 interface) and MSX disks (MSXDOS 1.0 or above).
 
 Not every platform has same function. For instance ESXDOS version supports loading/saving to disk, but Amstrad CPC doesn't cause DAAD already supports saving/loading to/from floppy and/or M4. 
 
