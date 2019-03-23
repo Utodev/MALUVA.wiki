@@ -43,8 +43,12 @@ Algunos autores que sepan programar se preguntarán por qué esto va así y no a
 
 SC2DAAD es un conversor pensado para convertir de distintos tipos de gráfico de ordenadores de 8 bit, a un formato propio para cada plataforma, que está pensado para ser cargado fácil desde cada una. 
 
-SC2DAAD ahora mismo convierte de .SCR de Spectrum a .ZXS para Spectrum, de SCR/PAL (de CPCImgConv)  en CPC, a .CPC para Amstrad, y de .SC2 de MSX  a .MS2.
+SC2DAAD ahora mismo convierte:
+- Para Spectrum de .SCR a .ZXS
+- Para CPC de .SCR/.PAL (de CPCImgConv)  a .CPC
+- Para C64 de HighResolution .ART (de Art Studio) a .64
+- para MSX, de .SC2 a .MS2.
 
-Podéis ejecutarlo sin parámetros para ver las opciones, o ejecutarlo con el parámetro zx/msx/cpc para ver las opciones específicas de cada máquina.
+Podéis ejecutarlo sin parámetros para ver las opciones, o ejecutarlo con el parámetro zx/msx/cpc/c64 para ver las opciones específicas de cada máquina.
 
-En la distribución en Github está el ejecutable para Windows, pero para compilar SC2DAAD solo necesitáis instalar freepascal (fpc) o Lazarus, y ejecutar "fpc SC2DAAD.PAS".
+En la distribución en Github está el ejecutable para Windows, pero para compilar SC2DAAD solo necesitáis instalar freepascal (fp, y fpc-src) o Lazarus, y ejecutar "fpc SC2DAAD.PAS".
