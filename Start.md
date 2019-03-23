@@ -39,11 +39,14 @@ If a given function does not require any parameter you have to put it anyway (ju
 
 ## SC2DAAD
 
-
 SC2DAAD is a converter from several 8 bit computer graphic format to the format used by MALUVA, which also differs per platform. 
 
-SC2DAAD converts right now from Spectrum .SCR to .ZXS for DAAD, from .SCR/.PAL (from CPCImgConv) from CPC, to .CPC for DAAD, and for MSX .SC2 to .MS2.
+SC2DAAD converts right now:
+- From Spectrum .SCR to .ZXS
+- From CPC .SCR/.PAL (from CPCImgConv) to .CPC
+- From C64 .ART (from Art Studio) to .64
+- From MSX .SC2 to .MS2.
 
-The online distribution includes only Windows binaries for SC2DAAD, but it's source is easy to compile, just downloads Free pascal (fpc) or Lazarus and run
+The online distribution includes only Windows binaries for SC2DAAD, but it's source is easy to compile, just downloads Free pascal (fpc) and fpc-src or whole Lazarus package and run
 
 ```fpc SC2DAAD.PAS```
