@@ -34,6 +34,7 @@ Algunos autores que sepan programar se preguntarán por qué esto va así y no a
 * [[ZX Spectrum ESXDOS]]
 * [[Amstrad CPC]]
 * [[MSX MSXDOS]]
+* [[Commodore 64]]
 * [[ZX Spectrum Dandanator]]
 * [[ZX Spectrum +3DOS]]
 
