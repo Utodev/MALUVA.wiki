@@ -34,7 +34,7 @@ If a given function does not require any parameter you have to put it anyway (ju
 * [[ZX Spectrum ESXDOS English]]
 * [[Amstrad CPC English]]
 * [[MSX MSXDOS English]]
-* [[ZX Spectrum +3DOS English]]
+* [[Commodore 64 English]]
 * [[ZX Spectrum Dandanator English]]
 
 ## SC2DAAD
