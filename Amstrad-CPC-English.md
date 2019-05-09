@@ -1,7 +1,7 @@
 
 The extension for Amstrad CPC works both on AMSDOS with 3" floppy disk,and M4 interface.
 
-For CPC you should generate the usual BIN file and then put the .CPC image files in the same folder/disk. MALUVA tools include a replacement for MCRF CP/M tool, so you can use it from Windows/OSX/Linux easily.la por comodidad.
+For CPC you should generate the usual BIN file and then put the .CPC image files in the same folder/disk. [DRC Project](https://github.com/Utodev/DRC) include a replacement for MCRF CP/M tool, so you can use it from Windows/OSX/Linux easily.la por comodidad.
 
 ## Function 0 : Load raster image
 
