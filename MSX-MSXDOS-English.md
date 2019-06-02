@@ -8,9 +8,11 @@ Apart of that you should include:
 * The MDG graphic file created with DAAD's DG and converted to MSX's MDG file. It should be a single graphic file (just one room) with the fort. Name it DAAD.MDG
 * The DDB file generated with DAAD compiler, named DAAD.DDB
 
+* Optionally you can add a file named DAAD.SC2 to the disk , which will be used as loading screen in that case.
+
 With all that in the disk you can boot you MSX or emulator and run the game typing MSXDAAD. Of course you can rename MSXDAAD.COM to MYGAME.COM or whatever you prefer. Obviously, you should also add any .MS2 graphic images generated from .SC2 files.
 
-Optionally,  you can rename the Z80, MDG and DDB files. To do that, you'll have to create a text file named FILES.BIN with just one row with 33 characters: first 11 for the MDG file name, next 11 characters for the DDB, and finally 11 more for the  Z80 file. If the file name without extension is less than 8 characters, you'll have to fill with spaces. For instance if FILES.BIN contains "COCOLISOMDGCOCOLISODDBCOCOLISOZ80"  (wihtout the quotes) files COCOLISO.MDG, COCOLISO.DDB and COCOLISO.Z80 would be loaded, while if FILES.BIN caontains "TEST    GRATEXT    DDBDAADINT RUN" then TEST.GRA, TEXT.DDB and DAADINT.RUN would be loaded.
+Optionally,  you can rename the Z80, MDG and DDB files. To do that, you'll have to create a text file named FILES.BIN with just one row with 44 characters: first 11 for the MDG file name, next 11 characters for the DDB, 11 more for the  Z80 file and finally 11 more for the SC2 file. If the file name without extension is less than 8 characters, you'll have to fill with spaces. For instance if FILES.BIN contains "COCOLISOMDGCOCOLISODDBCOCOLISOZ80"  (wihtout the quotes) files COCOLISO.MDG, COCOLISO.DDB and COCOLISO.Z80 would be loaded, while if FILES.BIN caontains "TEST    GRATEXT    DDBDAADINT RUN" then TEST.GRA, TEXT.DDB and DAADINT.RUN would be loaded.
 
 
 
