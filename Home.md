@@ -32,11 +32,11 @@ Si una función no necesitara parámetro adicional hay que ponerlo de todos modo
 Algunos autores que sepan programar se preguntarán por qué esto va así y no al reves (primero la función y luego el parámetro), la respuesta es que DAAD permite indirección solo en el primer parámetro, y como se verá más adelante para algunos usos disponer de indirección es esencial.
 
 * [[ZX Spectrum ESXDOS]]
+* [[ZX Spectrum +3DOS]]
 * [[Amstrad CPC]]
 * [[MSX MSXDOS]]
 * [[Commodore 64]]
 * [[ZX Spectrum Dandanator]]
-* [[ZX Spectrum +3DOS]]
 
 ## SC2DAAD
 
