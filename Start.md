@@ -32,7 +32,7 @@ So an extern call would be like this:
 If a given function does not require any parameter you have to put it anyway (just place a "0" there).
 
 * [[ZX Spectrum ESXDOS English]]
-* [[ZX Spectrum Plus 3 English]]
+* [[ZX Spectrum Plus3 English]]
 * [[Amstrad CPC English]]
 * [[MSX MSXDOS English]]
 * [[Commodore 64 English]]
