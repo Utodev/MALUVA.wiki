@@ -30,7 +30,7 @@ So an extern call would be like this:
 ```EXTERN <parameter> <function number> ```
 
 If a given function does not require any parameter you have to put it anyway (just place a "0" there).
-
+[texto](enlace)
 * [ZX Spectrum ESXDOS English](ZX Spectrum ESXDOS)
 * [ZX Spectrum Plus3 English](ZX Spectrum Plus 3)
 * [Amstrad CPC English](Amstrad CPC)
