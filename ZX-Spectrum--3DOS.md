@@ -1,1 +1,1 @@
-The Spectrum +3 version of Maluva uses same files and same functions than the [ESXDOS version](ZX-Spectrum-ESXDOS). Just follow the instructions for ESXDOS and make sure to user the proper BIN file (MLV_P3.BIN) instead of ESXDOS one (MLVESX.BIN).
+La versión para Spectrum +3 de Maluva usa los mismos ficheros y mismas funciones que la de [ESXDOS](ZX-Spectrum-ESXDOS). Simplemete sigue las instrucciones para ESXDOS y asegurate de usar el binario adecuado (MLV_P3.BIN) en lugar del de ESXDOS (MLVESX.BIN).
