@@ -1,5 +1,5 @@
 
-Maluva supports several functions depending on target platfom. It is avaliable for ZX Spectrum (ESXDOS), Amstrad CPC (real disk and M4 interface) and MSX disks (MSXDOS 1.0 or above).
+Maluva supports several functions depending on target platfom. It is avaliable for ZX Spectrum (ESXDOS), Amstrad CPC (real disk and M4 interface), MSX disks (MSXDOS 1.0 or above) and ZX Spectrum Next (layer 2 images, using ESXDOS compatibility).
 
 Not every platform has same function. For instance ESXDOS version supports loading/saving to disk, but Amstrad CPC doesn't cause DAAD already supports saving/loading to/from floppy and/or M4. 
 
@@ -47,7 +47,9 @@ SC2DAAD converts right now:
 - From CPC .SCR/.PAL (from CPCImgConv) to .CPC
 - From C64 .ART (from Art Studio) to .64
 - From MSX .SC2 to .MS2.
+- From PCX 256x192, 256 colors, to .NXT
 
-The online distribution includes only Windows binaries for SC2DAAD, but it's source is easy to compile, just downloads Free pascal (fpc) and fpc-src or whole Lazarus package and run
+
+SC2DAAD is easy to compile, just downloads Free pascal (fpc) and fpc-src or whole Lazarus package and run
 
 ```fpc SC2DAAD.PAS```
