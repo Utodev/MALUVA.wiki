@@ -39,6 +39,7 @@ Algunos autores que sepan programar se preguntarán por qué esto va así y no a
 * [[MSX MSXDOS]]
 * [[Commodore 64]]
 * [[ZX Spectrum Dandanator]]
+* [[ZX Spectrum Next]]
 
 ## SC2DAAD
 
