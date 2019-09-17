@@ -1,7 +1,7 @@
 ![English](http://www.ngpaws.com/wikires/english.gif) [Click here for english documentation](Start).
 
 
-Maluva soporta distintas funciones, que dependen de la plataforma de destino. Por el momento está disponible para ZX Spectrum (ESXDOS y +3DOS), Amstrad CPC (disquete y interfaz M4), Commodore 64 (disco o SC2IEC) y MSX disquete (MSXDOS 1.0).
+Maluva soporta distintas funciones, que dependen de la plataforma de destino. Por el momento está disponible para ZX Spectrum (ESXDOS y +3DOS), Amstrad CPC (disquete y interfaz M4), Commodore 64 (disco o SC2IEC, MSX disquete (MSXDOS 1.0) y ZX Spectrum Next (usando layer2 y la capa de compatibilidad ESXDOS).
 
 Además, hay una versión bastante funcional para Dandanator, pero como es algo más complicado de manejar, si queréis usarla, contactad conmigo.
 
@@ -50,7 +50,8 @@ SC2DAAD ahora mismo convierte:
 - Para CPC de .SCR/.PAL (de CPCImgConv)  a .CPC
 - Para C64 de HighResolution .ART (de Art Studio) a .64
 - para MSX, de .SC2 a .MS2.
+- para Spectrum Next, de PCX 256x192, 256 colore a .NXT
 
-Podéis ejecutarlo sin parámetros para ver las opciones, o ejecutarlo con el parámetro zx/msx/cpc/c64 para ver las opciones específicas de cada máquina.
+Podéis ejecutarlo sin parámetros para ver las opciones, o ejecutarlo con el parámetro zx/msx/cpc/c64/next para ver las opciones específicas de cada máquina.
 
-En la distribución en Github está el ejecutable para Windows, pero para compilar SC2DAAD solo necesitáis instalar freepascal (fp, y fpc-src) o Lazarus, y ejecutar "fpc SC2DAAD.PAS".
+Para compilar SC2DAAD solo necesitáis instalar freepascal (fp, y fpc-src) o Lazarus, y ejecutar "fpc SC2DAAD.PAS".
