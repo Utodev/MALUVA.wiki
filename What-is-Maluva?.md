@@ -17,22 +17,9 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 | XLOAD    |       Yes       |     Yes     | Native | Native | Yes |       Yes      | Native |
 | XMESSAGE |       Yes       |     Yes     |   Yes  |   Yes  | Yes |       Yes      |   No   |
 
-## Using Maluva
+## Using Maluva Functions with DRC
 
 Although it's possible to use Maluva - at least partially - with old DC compiler, it's much better if you use it with the new compiler: [DRC](https://github.com/Utodev/DRC)
-
-Once you have DRC working, you can add Maluva as first line, before the /CTL section, in the DSF file:
-
-```
-#extern "MLV_CPC.BIN"
-/CTL
-```
-
-Please notice you have to use the proper BIN filefor each target. For instance in the example above the CPC version of Maluva is being used. You can of course use #ifdef to determine which version you load depending on target machine.
-
-Once you have Maluva included, you can use the maluva function in the processes, check below how to use each function:
-
-## Using Maluva Functions with DRC
 
 ### Function 0 : XPICTURE
 
