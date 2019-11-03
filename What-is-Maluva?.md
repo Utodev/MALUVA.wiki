@@ -19,7 +19,7 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 
 ## Using Maluva
 
-You can use Maluva with old DC compiler, but it's much better if you use it with the new compiler: [DRC](https://github.com/Utodev/DRC)
+Although it's possible to use Maluva - at least partially - with old DC compiler, it's much better if you use it with the new compiler: [DRC](https://github.com/Utodev/DRC)
 
 Once you have DRC working, you can add Maluva as first line, before the /CTL section, in the DSF file:
 
@@ -29,14 +29,6 @@ Once you have DRC working, you can add Maluva as first line, before the /CTL sec
 `
 Please notice you have to use the proper BIN filefor each target. For instance in the example above the CPC version of Maluva is being used. You can of course use #ifdef to determine which version you load depending on target machine.
 
-For old DC compiler, you have to add Maluva just after the /CTL section title:
-
-`
-/CTL
-#extern MLV_CPC.BIN
-`
-
 Once you have Maluva included, you can use the maluva function in the processes, check below how to use each function:
 
-* [[Using Maluva Functions with DRC]]
-* [[Using Maluva Functions with old DC compiler]]
+[[Using Maluva Functions with DRC]]
