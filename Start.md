@@ -39,6 +39,11 @@ So an extern call would be like this:
 
 If a given function does not require any parameter you have to put it anyway (just place a "0" there).
 
+Current available functions are:
+
+Function 0: displays a raster picture, parameter 1 is the picture number
+Function 1:
+
 * [[ZX Spectrum ESXDOS English]]
 * [[ZX Spectrum Plus3 English]]
 * [[Amstrad CPC English]]
