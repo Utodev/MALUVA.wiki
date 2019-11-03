@@ -1,58 +1,79 @@
-![English](http://www.ngpaws.com/wikires/english.gif) [Click here for english documentation](Start).
+Maluva is a DAAD extension which can be loaded so DAAD has new features not included in the original interpreters. Maluva supports different features, and most of them are supported by all the 8 bit targets DAAD supports. In some cases, a specific feature is not suported by Maluva for a given target, cause that target already supported that feature natively.
 
+## Which functions are provided by Maluva?
 
-Maluva soporta distintas funciones, que dependen de la plataforma de destino. Por el momento está disponible para ZX Spectrum (ESXDOS y +3DOS), Amstrad CPC (disquete y interfaz M4), Commodore 64 (disco o SC2IEC, MSX disquete (MSXDOS 1.0) y ZX Spectrum Next (usando layer2 y la capa de compatibilidad ESXDOS).
+* Maluva can load raster graphics directly from floppy or hard drive, so you can make better pictures than those vectorial graphics used in the 80s, and also save the RAM those vectorial graphics were using, so you can develope larger adventures. This function is named XPICTURE.
 
-Además, hay una versión bastante funcional para Dandanator, pero como es algo más complicado de manejar, si queréis usarla, contactad conmigo.
+* Maluva can load and save the game status to floppy or hard disk. These functions are named XSAVE and XLOAD.
 
-No todas las plataformas tienen las mismas funciones. Por ejemplo la versión para ESXDOS de MALUVA añade las funciones da cargar y grabar partida porque de otro modo se grabaría en cinta, pero la versión de CPC no las necesita porque DAAD ya es capaz de grabar en disco en CPC.
+* Maluva can load messages (text) directly from disk, what would allow you to create large games with more text, and not be limited to the amount of text fitting in memory. This function is called XMES and/or XMESSAGE (like the normal messages are called via MES or XMESSAGE condacts).
 
-## INCLUSION EN EL CÓDIGO FUENTE
+## Which functions are implemented for each platform?
 
-Para incluir MALUVA en el código fuente de DAAD debe hacerse incluyendo la directiva #extern junto con el nombre del fichero BIN de la distribución de Maluva que corresponda a la plataforma a generar, en la sección /CTL del SCE por ejemplo para así sería para ESXDOS:
+|          | Spectrum ESXDOS | Spectrum +3 |   CPC  |   C64  | MSX | Spectrum  Next |   PCW  |
+|----------|:---------------:|:-----------:|:------:|:------:|:---:|:--------------:|:------:|
+| XPICTURE |       Yes       |     Yes     |   Yes  |   Yes  | Yes |       Yes      | Native |
+| XSAVE    |       Yes       |     Yes     | Native | Native | Yes |       Yes      | Native |
+| XLOAD    |       Yes       |     Yes     | Native | Native | Yes |       Yes      | Native |
+| XMESSAGE |       Yes       |     Yes     |   Yes  |   Yes  | Yes |       Yes      |   No   |
 
-/CTL    ;Sección de control
-#extern MLV_ESX.BIN
+## Using Maluva Functions with DRC
 
-Y asi sería para CPC:
+Although it's possible to use Maluva - at least partially - with old DC compiler, it's much better if you use it with the new compiler: [DRC](https://github.com/Utodev/DRC)
 
-/CTL    ;Sección de control
-#extern MLV_CPC.BIN
+### Function 0 : XPICTURE
 
-Es importante, absolutamente necesario, que se coloque como lo primero que haya en esa sección, sin nada por delante, y obviamente es necesario copiar el fichero BIN correspondiente en la carpeta donde esté nuestro .SCE.
+DRC soporta el condacto directamente:
 
-## FUNCIONES POR PLATAFORMA
+`XPICTURE <picno>`
 
-Las llamadas a MALUVA se hacen mediante el condacto EXTERN, que tiene dos parámetros. Usaremos el segundo para indicar la función y el primero si es necesario para indicarle a la función en concreto un parámetro adicional.
+You can of course use indirection in that parameter, for instance use this call to load the picture whose number is the current location number:
 
-Así una llamade EXTERN sería así:
+`XPICTURE @38`
 
-EXTERN <parámetro adicional> <número de función> 
+You can also use it directly to load a specific picture:
 
-Si una función no necesitara parámetro adicional hay que ponerlo de todos modos (se puede poner un 0 mismamente). 
+`XPICTURE 112`
 
-Algunos autores que sepan programar se preguntarán por qué esto va así y no al reves (primero la función y luego el parámetro), la respuesta es que DAAD permite indirección solo en el primer parámetro, y como se verá más adelante para algunos usos disponer de indirección es esencial.
+The picture files should be available in the disk where the game is, and their file name should be in the following format:
 
-* [[ZX Spectrum ESXDOS]]
-* [[ZX Spectrum +3DOS]]
-* [[Amstrad CPC]]
-* [[MSX MSXDOS]]
-* [[Commodore 64]]
-* [[ZX Spectrum Next]]
-* [[ZX Spectrum Dandanator]]
+`nnn.ext`
 
-## SC2DAAD
+Where nnn is the picture number with three digits (i.e. 001, 067 or 212) and ext depends on target:
 
+* ZXS: for ZX Spectrum +3 or ESXDOS (001.ZXS, 067.ZXS, 212.ZXS)
+* NXT: for ZX Spectrum Next (001.NXT, 067.NXT, 212.NXT)
+* MSX: for MSX (001.MSX, 067.MSX, 212.MSX)
+* CPC: for CPC (001.CPC, 067.CPC, 212.CPC)
+* 64: for Commodore 64. Important note: Commodore 64 files should not have the dot to separate number and extension (00164, 06764 and 212).
 
-SC2DAAD es un conversor pensado para convertir de distintos tipos de gráfico de ordenadores de 8 bit, a un formato propio para cada plataforma, que está pensado para ser cargado fácil desde cada una. 
+To create the files required you should use [[SC2DAAD]] utility, avaliable in the Maluva package.
 
-SC2DAAD ahora mismo convierte:
-- Para Spectrum de .SCR a .ZXS
-- Para CPC de .SCR/.PAL (de CPCImgConv)  a .CPC
-- Para C64 de HighResolution .ART (de Art Studio) a .64
-- para MSX, de .SC2 a .MS2.
-- para Spectrum Next, de PCX 256x192, 256 colore a .NXT
+Please notice DRC would convert XPICTURE calls into PICTURE calls when the target platform does support raster graphics natively.
 
-Podéis ejecutarlo sin parámetros para ver las opciones, o ejecutarlo con el parámetro zx/msx/cpc/c64/next para ver las opciones específicas de cada máquina.
+### Function 1: XSAVE
 
-Para compilar SC2DAAD solo necesitáis instalar freepascal (fp, y fpc-src) o Lazarus, y ejecutar "fpc SC2DAAD.PAS".
+DRC supports the XSAVE condact, which will be replaced by SAVE condact automatically when the target platform does natively support saving to disk.
+
+`XSAVE`
+
+### Function 2: LOAD
+
+DRC supports the XLOAD condact, which will be replaced by LOAD condact automatically when the target platform does natively support loading from disk.
+
+`XLOAD`
+
+### Functión 3: XMESSAGE
+
+DRC supports the XMESSAGE and XMES condacts, which will be replaced my MESSAGE and MES if the target platform does not support loading messages from files.
+
+```
+XMESSAGE "Hello world!"
+XMES "This is a message without carriage return"
+```
+
+To make XMESSAGES work you have to make sure you include in the game floppy disk the file 0.XMB generated by DRC, apart from the .DDB file. 
+
+Please notice for CPC there could be several XMB files, in the nn.XBM format, make sure you copy them all
+
+Also notice for C64 there could be several XMB files too, make sure you copy them to disk without extension (i.e. if you have 00.XMB and 01.XMB make sure you copy them as '00' and '01')
