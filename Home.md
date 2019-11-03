@@ -10,7 +10,7 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 
 ## Which functions are implemented for each platform?
 
-|          | Spectrum ESXDOS | Spectrum +3 |   CPC  |   C64  | MSX | Spectrum  Next |   PCW  |
+|          | Spectrum ESXDOS | Spectrum +3 |   CPC  |   C64 / Plus4  | MSX | Spectrum  Next |   PCW  |
 |----------|:---------------:|:-----------:|:------:|:------:|:---:|:--------------:|:------:|
 | XPICTURE |       Yes       |     Yes     |   Yes  |   Yes  | Yes |       Yes      | Native |
 | XSAVE    |       Yes       |     Yes     | Native | Native | Yes |       Yes      | Native |
