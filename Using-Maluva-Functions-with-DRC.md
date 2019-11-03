@@ -44,5 +44,7 @@ DRC supports the XLOAD condact, which will be replaced by LOAD condact automatic
 
 DRC supports the XMESSAGE and XMES condacts, which will be replaced my MESSAGE and MES if the target platform does not support loading messages from files.
 
-`XMESSAGE "Hello world!"
- XMES "This is a message without carriage return"`
+```
+XMESSAGE "Hello world!"
+XMES "This is a message without carriage return"
+```
