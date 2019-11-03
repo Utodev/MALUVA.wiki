@@ -1,4 +1,4 @@
-## Función 0 : XPICTURE
+## Function 0 : XPICTURE
 
 DRC soporta el condacto directamente:
 
@@ -24,21 +24,18 @@ Where nnn is the picture number with three digits (i.e. 001, 067 or 212) and ext
 * CPC: for CPC (001.CPC, 067.CPC, 212.CPC)
 * 64: for Commodore 64. Important note: Commodore 64 files should not have the dot to separate number and extension (00164, 06764 and 212).
 
+To create the files required you should use [[SC2DAAD]] utility, avaliable in the Maluva package.
 
--------------
+Please notice DRC would convert XPICTURE calls into PICTURE calls when the target platform does support raster graphics natively.
 
-Esta función carga un gráfico raster sin comprimir de una altura variable en la pantalla. Los gráficos raster son generados por la herramienta SC2DAAD que está incluida en MALUVA. Para que se carguen por parte del EXTERN tiene que tener la extensión NXT y tener tres cifras para el número. Por ejemplo la localidad 12 debería tener un gráfico llamado 012.NXT
+## Function 1: XSAVE
 
-Parámetros: se pasará como segundo parámetro el número de gráfico a cargar, por ejemplo "EXTERN 12 0" cargará el gráfico 012.NXT, y "EXTERN [38] 0" cargará el gráfico de la localidad donde está el jugador (porque el flag 38 contiene el número de dicha localidad). Esta última llamada es especialmente útil para reemplazar en el fichero SCE la llamada "PICTURE [Player]" y así hacer que los gráficos vectoriales no salgan y en su lugar salgan los raster.
+DRC supports the XSAVE condact, which will be replaced by SAVE condact automatically when the target platform does natively support saving to disk.
 
-Notese que no hay problema en crear un gráfico con el número de una localidad que no existe, por ejemplo 137.NXTen una aventura con solo 12 localidades. Esos gráficos pueden usarse para ser mostrados a voluntad cuando se quiera (EXTERN 137 0).
+## Function 2: LOAD
 
+DRC supports the XLOAD condact, which will be replaced by LOAD condact automatically when the target platform does natively support loading from disk.
 
-## Función 1: Grabar partida 
+## Functión 3: XMESSAGE
 
-Esta función tiene un parámetro adicional irrelevante (poner cualquier cosa), y permite grabar la partida en disco. Se llamaría con "EXTERN 0 1" y lo ideal es sustituir en nuestro fichero SCE el condacto SAVE por la misma. Si por cualquier razón no puede escribir el fichero (por ejemplo que el disco esté lleno o que se haya retirado el mismo) mostrará el mensaje del sistema 57 (error de E/S).
-
-## Función 2: Cargar partida
-
-Esta función tiene un parámetro adicional irrelevante (poner cualquier cosa), y permite cargar la partida desde disco. Se llamaría con "EXTERN 0 2" y lo ideal es sustituir en nuestro fichero SCE el condacto LOAD por la misma. Si por cualquier razón no puede leer el fichero (por ejemplo que no exista o que se haya retirado el disco) mostrará el mensaje del sistema 57 (error de E/S).
-
+DRC supports the XMESSAGE and XMES condacts, which will be replaced my MESSAGE and MES if the target platform does not support loading messages from files.
