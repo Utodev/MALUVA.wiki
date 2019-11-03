@@ -32,10 +32,17 @@ Please notice DRC would convert XPICTURE calls into PICTURE calls when the targe
 
 DRC supports the XSAVE condact, which will be replaced by SAVE condact automatically when the target platform does natively support saving to disk.
 
+`XSAVE`
+
 ## Function 2: LOAD
 
 DRC supports the XLOAD condact, which will be replaced by LOAD condact automatically when the target platform does natively support loading from disk.
 
+`XLOAD`
+
 ## Functión 3: XMESSAGE
 
 DRC supports the XMESSAGE and XMES condacts, which will be replaced my MESSAGE and MES if the target platform does not support loading messages from files.
+
+`XMESSAGE "Hello world!"
+ XMES "This is a message without carriage return"`
