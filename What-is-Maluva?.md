@@ -10,3 +10,10 @@ Which functions are provided by Maluva?
 
 Which functions are implemented for each platform?
 
+|          | ZX Spectrum ESXDOS | ZX Spectrum +3 | Amstrad CPC | Commodore 64 | MSX | ZX Spectrum  Next | Amstrad PCW |
+|----------|:------------------:|:--------------:|:-----------:|:------------:|:---:|:-----------------:|:-----------:|
+| XPICTURE |          X         |        X       |             |              |     |                   |             |
+| XSAVE    |          X         |        X       |             |              |     |                   |             |
+| XLOAD    |          X         |        X       |             |              |     |                   |             |
+| XMESSAGE |          X         |        X       |             |              |     |                   |             |
+
