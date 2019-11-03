@@ -41,8 +41,12 @@ If a given function does not require any parameter you have to put it anyway (ju
 
 Current available functions are:
 
-Function 0: displays a raster picture, parameter 1 is the picture number
-Function 1:
+* Function 0: displays a raster picture, parameter 1 is the picture number
+* Function 1: saves game status, requires no additional parameters.
+* Function 2: loads game status, requires no additional parameters.
+* Function 3: displays a message saved in a separated file. Firs parameter is the least significant byte of an offset, and there is an additional thrid byte (a byte saved after the condact in the DDB file) which holds the most significant byte. That offset is understood by Maluva as the position within a file, or within several files that make a total of 64K maximum. Although it is possible to work with this files using DC, only the new compiler DRC handles that for you, by using the XMES and XMESSAGE condacts, which make all this transparent for you (you use XMES or XMESSAGE just as MES or MESSAGE and DRC will generate the EXTERN calls automatically).
+
+So which functions are supported by each target?
 
 * [[ZX Spectrum ESXDOS English]]
 * [[ZX Spectrum Plus3 English]]
