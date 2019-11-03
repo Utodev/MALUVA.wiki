@@ -23,10 +23,11 @@ Although it's possible to use Maluva - at least partially - with old DC compiler
 
 Once you have DRC working, you can add Maluva as first line, before the /CTL section, in the DSF file:
 
-`
+```
 #extern "MLV_CPC.BIN"
 /CTL
-`
+```
+
 Please notice you have to use the proper BIN filefor each target. For instance in the example above the CPC version of Maluva is being used. You can of course use #ifdef to determine which version you load depending on target machine.
 
 Once you have Maluva included, you can use the maluva function in the processes, check below how to use each function:
