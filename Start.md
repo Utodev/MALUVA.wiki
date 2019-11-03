@@ -1,25 +1,33 @@
 
-Maluva supports several functions depending on target platfom. It is avaliable for ZX Spectrum (ESXDOS), Amstrad CPC (real disk and M4 interface), MSX disks (MSXDOS 1.0 or above) and ZX Spectrum Next (layer 2 images, using ESXDOS compatibility).
+Maluva supports several functions depending on target platfom. It is avaliable for ZX Spectrum (ESXDOS and +3), Amstrad CPC (real disk and M4 interface), MSX disks (MSXDOS 1.0 or above), Commodore 64 and ZX Spectrum Next (layer 2 images, using ESXDOS compatibility).
 
 Not every platform has same function. For instance ESXDOS version supports loading/saving to disk, but Amstrad CPC doesn't cause DAAD already supports saving/loading to/from floppy and/or M4. 
 
+## MALUVA and DRC
+
+Maluva can work with original DAAD compiler (DC) or new DAAD compiler (DRC). Some advantages of Maluva, as extra messages loaded from disk, are not supported by old DC though.
+
 ## INCLUDING MALUVA IN YOUR SOURCE CODE
 
-To include MALUVA in DAAD source you have to add the #extern reserved word just after the /CTL heading. For instance, for ESXDOS you have to write:
+To include MALUVA in DAAD source you have to add the #extern reserved word:
+
 
 ```
-/CTL    ;Sección de control
+For DC just after the /CTL section:
+
+/CTL    
 #extern MLV_ESX.BIN
 ```
 
-And for CPC:
-
 ```
-/CTL    ;Sección de control
-#extern MLV_CPC.BIN
+For DRC just before the /CTL section:
+
+#extern "MLV_CPC.BIN"
+/CTL    
 ```
 
-It's important, actually necessery, to put #extern order first in that section. No other code should be placed in between /CTL and #extern.
+Please notice DRC expects Maluva binary to be in between quotes. Also take in mind you will have to include the Maluva binary for your target. So for instance in the examples above the binary for ZX Spectrum-ESXDOS is being used in the first example, and CPC target is being used in second one.
+
 
 ## FUNCTIONS PER PLATFORM
 
