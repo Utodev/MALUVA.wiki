@@ -55,13 +55,17 @@ Please notice DRC would convert XPICTURE calls into PICTURE calls when the targe
 
 DRC supports the XSAVE condact, which will be replaced by SAVE condact automatically when the target platform does natively support saving to disk.
 
-`XSAVE`
+`XSAVE opt`
+
+In case the target directly natively supports saving to disk, DRC will replace XSAVE with a standar SAVE call automatically. Although XSAVE has opt parameter as the original SAVE condact, the value will be ignored, but will be used in case XSAVE becomes eventually a standard SAVE.
 
 ### Function 2: LOAD
 
 DRC supports the XLOAD condact, which will be replaced by LOAD condact automatically when the target platform does natively support loading from disk.
 
-`XLOAD`
+`XLOAD opt`
+
+In case the target directly natively supports loading from disk, DRC will replace XLOAD with a standar LOAD call automatically. Although XLOAD has opt parameter as the original LOAD condact, the value will be ignored, but will be used in case XLOAD becomes eventually a standard LOAD.
 
 ### Functión 3: XMESSAGE
 
