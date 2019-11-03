@@ -21,6 +21,14 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 
 Although it's possible to use Maluva - at least partially - with old DC compiler, it's much better if you use it with the new compiler: [DRC](https://github.com/Utodev/DRC)
 
+To let DRC know you will use Maluva you have to define it as an extern just before the /CTL section:
+
+```
+#extern "MALUVA"
+/CTL
+```
+Please notice DRC accepts only a BIN file as parameter for #extern, but if the parameter is "MALUVA" then it will determine which BIN file is used depending on target and subtarget chosen. So for instance, if your target is CPC, then DRC will replace that "MALUVA" with "MLC_CPC.BIN", and if target/subtarget is ZX/PLUS3 then it will replace "MALUVA" with "MLV_P3.BIN". Make sure you have downloaded all BIN files you need from [Maluva release folder](https://github.com/Utodev/MALUVA/tree/master/Release).
+
 ### Function 0 : XPICTURE
 
 DRC soporta el condacto directamente:
