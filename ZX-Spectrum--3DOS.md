@@ -1,1 +1,0 @@
-La versión para Spectrum +3 de Maluva usa los mismos ficheros de imágenes y mismas funciones que la de [ESXDOS](ZX-Spectrum-ESXDOS). Simplemete sigue las instrucciones para ESXDOS y asegurate de usar el binario adecuado (MLV_P3.BIN) en lugar del de ESXDOS (MLVESX.BIN).
