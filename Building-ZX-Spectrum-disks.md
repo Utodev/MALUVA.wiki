@@ -18,10 +18,17 @@ For Spectrum +3 you should create a Spectrum .DSK file with the following:
 The BASIC loader should be something like this:
 
 ```
-10 CLEAR 24575: LOAD "DAAD.SCR" $SCREENS
-20 LOAD "DS47IE.P3F" CODE : LOAD "DAAD.DDB" CODE 33792: RANDOMIZE USR 24576
+10 CLEAR 24575: LOAD "DAAD.SCR" $SCREENS: LOAD "CHARSET.SDG" CODE XXXXX
+20 LOAD "DS47IE.P3F" CODE 24576: LOAD "DAAD.DDB" CODE 33792: RANDOMIZE USR 24576
 ```
 
+That will load screen named DAAD.SCR, then CHARSET.SDG file, then English interpreter DS47IE.P3F, and finally DAAD.DDB database before execution. If you don't need a loading screen just don't add the SCR file to disk and remove the LOAD $SCREENS part.
+
+It's highly recomende you save that loader with name "DISK" and autorun, so it's loaded automatically from the LOADER option in the +3 menu.
+
+```
+SAVE "DISK" LINE 10
+```
 
 
 <a name="esxdos"></a>
