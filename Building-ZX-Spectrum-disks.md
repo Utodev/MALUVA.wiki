@@ -18,7 +18,8 @@ For Spectrum +3 you should create a Spectrum .DSK file with the following:
 The BASIC loader should be something like this:
 
 ```
-10 CLEAR 24575: LOAD "DAAD.SCR" $SCREENS : LOAD "DS47IE.P3F" CODE : LOAD "DAAD.DDB" CODE 33792: RANDOMIZE USR 24576
+10 CLEAR 24575: LOAD "DAAD.SCR" $SCREENS
+20 LOAD "DS47IE.P3F" CODE : LOAD "DAAD.DDB" CODE 33792: RANDOMIZE USR 24576
 ```
 
 
