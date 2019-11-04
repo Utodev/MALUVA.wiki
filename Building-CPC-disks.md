@@ -10,5 +10,7 @@ Once you have DAAD.BIN you should include it into a CPC disk, together with .CPC
 
 You can find the required files [following this link](http://www.ngpaws.com/downloads/DAAD/CPC).
 
+###Recommended software
 
+* CPCDiskXP is a tool for windows able to add files to a CPC .DSK file either via GUI or commandline.
 
