@@ -11,5 +11,21 @@ Of course, you can add also file 0.XMB if you use XMESSAGE function, or .MS2 fil
 
 You can find pre-made MSX disks which only miss the loading screen and DDB files [clicking this link](http://www.ngpaws.com/downloads/DAAD/MSX/).
 
+If you prefer the files having different names, you can of course rename MSXDAAD.COM file, and then you can also add a new file names FILES.BIN. It would be a text file with 44 characters, 11 per file like this:
+
+Original files:
+```
+DAAD    MDGDAAD    DDBDAAD    Z80DAAD    SC2
+```
+
+Replacement:
+
+```
+CETROSOLMDGCETROSOLDDBCETROSOLZ80PANTALLASC2
+```
+
+Please make sure you fill names with spaces like in the first example so the file length is exactly 44 characters, 11 per file.
+
+
 
 
