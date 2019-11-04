@@ -1,0 +1,1 @@
+To build CPC disk you have to create first a file named DAAD.BIN. That file can be bade using MCRF utility, which is bundles together with [DRC DAAD Compiler](http://www.ngpaws.com/downloads/DAAD/DRC/)
