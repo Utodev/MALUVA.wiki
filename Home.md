@@ -95,3 +95,6 @@ Also notice for C64 there could be several XMB files too, make sure you copy the
 There are several methods to build your final disks using Maluva, please follow the links for detailed explanation:
 
 * [[Building MSX disks]]
+* [[Building CPC disks]]
+* [[Building C64 disks]]
+* [[Building ZX Spectrum disks]]
