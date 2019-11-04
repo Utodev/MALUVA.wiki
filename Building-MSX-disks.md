@@ -13,15 +13,15 @@ You can find pre-made MSX disks which only miss the loading screen and DDB files
 
 If you prefer the files having different names, you can of course rename MSXDAAD.COM file, and then you can also add a new file names FILES.BIN. It would be a text file with 44 characters, 11 per file like this:
 
-Original files:
+This would be a FILES.BIN files changing nothing, with exactly same file names:
 ```
 DAAD    MDGDAAD    DDBDAAD    Z80DAAD    SC2
 ```
 
-Replacement:
+This would be a FILES.BIN file for CETROSOL.MDG,CETROSOL.DDB, INTERPRE,Z80 and PANTALLA.SC2:
 
 ```
-CETROSOLMDGCETROSOLDDBCETROSOLZ80PANTALLASC2
+CETROSOLMDGCETROSOLDDBINTERPREZ80PANTALLASC2
 ```
 
 Please make sure you fill names with spaces like in the first example so the file length is exactly 44 characters, 11 per file.
