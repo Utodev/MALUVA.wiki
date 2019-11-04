@@ -26,6 +26,10 @@ CETROSOLMDGCETROSOLDDBINTERPREZ80PANTALLASC2
 
 Please make sure you fill names with spaces like in the first example so the file length is exactly 44 characters, 11 per file.
 
+### Recommended software
+
+*MSX Disk Manager is able to manage MSX .DSK files either via GUI or command line.
+
 
 
 
