@@ -10,7 +10,7 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 
 ## Which functions are implemented for each platform?
 
-|          | Spectrum ESXDOS | Spectrum +3 |   CPC  |   C64 / Plus4  | MSX[(1)](#msxnote) | Spectrum  Next |   PCW  |
+|          | Spectrum ESXDOS | Spectrum +3 |   CPC  |   C64 / Plus4  | MSX | Spectrum  Next |   PCW  |
 |----------|:---------------:|:-----------:|:------:|:------:|:---:|:--------------:|:------:|
 | XPICTURE |       Yes       |     Yes     |   Yes  |   Yes  | Yes |       Yes      | Native |
 | XSAVE    |       Yes       |     Yes     | Native | Native | Yes |       Yes      | Native |
@@ -89,3 +89,9 @@ To make XMESSAGES work you have to make sure you include in the game floppy disk
 Please notice for CPC there could be several XMB files, in the nn.XBM format, make sure you copy them all.
 
 Also notice for C64 there could be several XMB files too, make sure you copy them to disk without extension (i.e. if you have 00.XMB and 01.XMB make sure you copy them as '00' and '01').
+
+## Building release disks
+
+There are several methods to build your final disks using Maluva, please follow the links for detailed explanation:
+
+* [[Building MSX disks]]
