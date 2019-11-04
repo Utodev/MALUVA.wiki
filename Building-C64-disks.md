@@ -4,6 +4,8 @@ Being all this procedure quite complicated, as the loaders are built in machine 
 
 Please notice despite DRC generating XMESSAGE files as 00.XMB, 01.XMB, etc. you will have to remove the extension before moving to D64 file.
 
+Please notice the linked english disk seem to include the Spanish interpreter (SDI). It's not really the case, it's just the English one renamed to SDI.
+
 ### Recommended software
 
 * D64 Editor allows adding files to D64 files from GUI or command line. Please notice when adding BPART1 D64 Editor will create file BPART1 if you add it as bpart1 (in lowercase). This is due to the fact C64 does not use ASCII, but PETSCII. You won't have any problem with pictures or xmessage files as the file names only include numbers.
