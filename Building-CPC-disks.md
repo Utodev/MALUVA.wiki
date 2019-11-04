@@ -14,3 +14,5 @@ You can find the required files [following this link](http://www.ngpaws.com/down
 
 * CPCDiskXP is a tool for windows able to add files to a CPC .DSK file either via GUI or commandline.
 
+* ConvImgCpc 0.10 can convert image files into .SCR files used by [[SC2DAAD]] to generate the image files loaded by Maluva extension (.CPC images). Pelase notice there are newer versions with more features you can use, but you will have to load them in version 0.10 last to be able to generate a .SCR file SC2DAAD understands.
+
