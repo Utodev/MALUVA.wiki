@@ -24,12 +24,17 @@ The BASIC loader should be something like this:
 
 That will load screen named DAAD.SCR, then CHARSET.SDG file, then English interpreter DS47IE.P3F, and finally DAAD.DDB database before execution. If you don't need a loading screen just don't add the SCR file to disk and remove the LOAD $SCREENS part.
 
-It's highly recomende you save that loader with name "DISK" and autorun, so it's loaded automatically from the LOADER option in the +3 menu.
+Please notice the SDG file is loaded at address XXXXX. That value should be replaced to 65536 - <size of SDG file> so if SDG file is 2038 bytes long then XXXXX = 65536-2038 = 63498.
+
+It's highly recommended you save that loader with name "DISK" and autorun, so it's loaded automatically from the LOADER option in the +3 menu.
 
 ```
 SAVE "DISK" LINE 10
 ```
 
+Of course, you should add to the disk the .ZXS files if you are using XPICTURE, and/or file 0.XMB if you are using XMESSAGES. Take in mind a +3 disk holds a maximum of 64 files. Make sure the .ZXS and 0.XBM files are added headerless, and on the other side the DDB file has a +3DOS header (DRC will add it for you with parameter -3h if you ask for it).
+
+As all this is a bit complicated, follow [this link](http://www.ngpaws.com/downloads/DAAD/ZX/PLUS3) to find two premade disk which only expect you to add the DDB file as DAAD.DDB, and replace the SCR file if you want (make sure you add a SCR file with +3DOS header).
 
 <a name="esxdos"></a>
 ## Spectrum with DivIDE/MMC and ESXDOS
