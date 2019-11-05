@@ -6,7 +6,7 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 * [Using Maluva Functions with DRC](#UsingMaluva)
 * [Building release disks](#buildDisk)
 
-<a href='Functions'></a>
+<a name='Functions'></a>
 ## Which functions are provided by Maluva?
 
 * Maluva can load raster graphics directly from floppy or hard drive, so you can make better pictures than those vectorial graphics used in the 80s, and also save the RAM those vectorial graphics were using, so you can develope larger adventures. This function is named XPICTURE.
@@ -15,7 +15,7 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 
 * Maluva can load messages (text) directly from disk, what would allow you to create large games with more text, and not be limited to the amount of text fitting in memory. This function is called XMES and/or XMESSAGE (like the normal messages are called via MES or XMESSAGE condacts).
 
-<a href='FunctionsPerPlatform'></a>
+<a name='FunctionsPerPlatform'></a>
 ## Which functions are implemented for each platform?
 
 |          | Spectrum ESXDOS | Spectrum +3 |   CPC  |   C64 / Plus4  | MSX | Spectrum  Next |   PCW  |
@@ -25,7 +25,7 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 | XLOAD    |       Yes       |     Yes     | Native | Native | Yes |       Yes      | Native |
 | XMESSAGE |       Yes       |     Yes     |   Yes  |   Yes  | Yes |       Yes      |   No   |
 
-<a href='UsingMaluva'></a>
+<a name='UsingMaluva'></a>
 ## Using Maluva Functions with DRC
 
 Although it's possible to use Maluva - at least partially - with old DC compiler, it's much better if you use it with the new compiler: [DRC](https://github.com/Utodev/DRC)
@@ -99,7 +99,7 @@ Please notice for CPC and C64 there could be several XMB files, in the nn.XBM fo
 
 
 
-<a href='buildDisk'></a>
+<a name='buildDisk'></a>
 ## Building release disks
 
 There are several methods to build your final disks using Maluva, please follow the links for detailed explanation:
