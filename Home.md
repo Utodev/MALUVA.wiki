@@ -3,6 +3,8 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 # Table of contents
 * [Which functions are provided by Maluva?](#Functions)
 * [Which functions are implemented for each platform?](#FunctionsPerPlatform)
+* [Using Maluva Functions with DRC](#UsingMaluva)
+* [Building release disks](#buildDisk)
 
 <a href='Functions'></a>
 ## Which functions are provided by Maluva?
@@ -23,6 +25,7 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 | XLOAD    |       Yes       |     Yes     | Native | Native | Yes |       Yes      | Native |
 | XMESSAGE |       Yes       |     Yes     |   Yes  |   Yes  | Yes |       Yes      |   No   |
 
+<a href='UsingMaluva'></a>
 ## Using Maluva Functions with DRC
 
 Although it's possible to use Maluva - at least partially - with old DC compiler, it's much better if you use it with the new compiler: [DRC](https://github.com/Utodev/DRC)
@@ -96,6 +99,7 @@ Please notice for CPC there could be several XMB files, in the nn.XBM format, ma
 
 Also notice for C64 there could be several XMB files too, make sure you copy them to disk without extension (i.e. if you have 00.XMB and 01.XMB make sure you copy them as '00' and '01').
 
+<a href='buildDisk'></a>
 ## Building release disks
 
 There are several methods to build your final disks using Maluva, please follow the links for detailed explanation:
