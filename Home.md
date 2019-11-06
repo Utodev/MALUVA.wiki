@@ -5,6 +5,8 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 * [Which functions are implemented for each platform?](#FunctionsPerPlatform)
 * [Using Maluva Functions with DRC](#UsingMaluva)
 * [Building release disks](#buildDisk)
+* [What does Maluva mean?](#Maluva)
+
 
 <a name='Functions'></a>
 ## Which functions are provided by Maluva?
@@ -108,3 +110,8 @@ There are several methods to build your final disks using Maluva, please follow 
 * [[Building CPC disks]]
 * [[Building C64 disks]]
 * [[Building ZX Spectrum disks]]
+
+<a name='Maluva'></a>
+## What does Maluva mean?
+
+Maluva is not a an acronym, nor has an special meaning, it's just a tribute to first adventure made with DAAD, which was a free version of "Adventure", named "La Aventura Original". One of the NPCs in that game was a dwarf named Maluvam which is some kind of shortening of spanish expression "mala uva", which is somehow similar, although maybe a bit softer, than "being a nasty piece of work".
