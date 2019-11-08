@@ -15,7 +15,7 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 
 * Maluva can load and save the game status to floppy or hard disk. These functions are named XSAVE and XLOAD.
 
-* Maluva can load messages (text) directly from disk, what would allow you to create large games with more text, and not be limited to the amount of text fitting in memory. This function is called XMES and/or XMESSAGE (like the normal messages are called via MES or XMESSAGE condacts).
+* Maluva can load messages (text) directly from disk, what would allow you to create large games with more text, and not be limited to the amount of text fitting in memory. This function is called XMES and/or XMESSAGE (like the normal messages are called via MES or MESSAGE condacts).
 
 <a name='FunctionsPerPlatform'></a>
 ## Which functions are implemented for each platform?
