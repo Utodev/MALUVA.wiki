@@ -62,7 +62,7 @@ Where nnn is the picture number with three digits (i.e. 001, 067 or 212) and ext
 
 * ZXS: for ZX Spectrum +3 or ESXDOS (001.ZXS, 067.ZXS, 212.ZXS)
 * NXT: for ZX Spectrum Next (001.NXT, 067.NXT, 212.NXT)
-* MSX: for MSX (001.MSX, 067.MSX, 212.MSX)
+* MS2: for MSX (001.MS2, 067.MS2, 212.MS2)
 * CPC: for CPC (001.CPC, 067.CPC, 212.CPC)
 * 64: for Commodore 64. Important note: Commodore 64 files should not have the dot to separate number and extension (00164, 06764 and 212).
 
