@@ -17,6 +17,8 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 
 * Maluva can load messages (text) directly from disk, what would allow you to create large games with more text, and not be limited to the amount of text fitting in memory. This function is called XMES and/or XMESSAGE (like the normal messages are called via MES or MESSAGE condacts).
 
+* Maluva can be told, in case the game have several parts, which part it is running. That helps having both parts in the same disk, using each one different file names. At the moment it's only used byt the XMESSAGEs function, so two different sets of files can hold the messages for each part.
+
 <a name='FunctionsPerPlatform'></a>
 ## Which functions are implemented for each platform?
 
