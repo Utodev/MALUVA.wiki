@@ -26,6 +26,7 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 | XSAVE    |       Yes       |     Yes     | Native | Native | Yes |       Yes      | Native |
 | XLOAD    |       Yes       |     Yes     | Native | Native | Yes |       Yes      | Native |
 | XMESSAGE |       Yes       |     Yes     |   Yes  |   Yes  | Yes |       Yes      |   No   |
+| XPART    |       Yes       |     Yes     |   Yes  |   Yes  | Yes |       Yes      |   No   |
 
 <a name='UsingMaluva'></a>
 ## Using Maluva Functions with DRC
