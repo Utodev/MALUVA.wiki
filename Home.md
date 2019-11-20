@@ -19,6 +19,8 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 
 * Maluva can be told, in case the game have several parts, which part it is running. That helps having both parts in the same disk, using each one different file names. At the moment it's only used byt the XMESSAGEs function, so two different sets of files can hold the messages for each part.
 
+* Maluva has a replacement for BEEP for some machines where BEEP condact was not supported. That also helps using XPLAY feature if you use the DRC compiler for DAAD, althoug XPLAY is not a Maluva function.
+
 <a name='FunctionsPerPlatform'></a>
 ## Which functions are implemented for each platform?
 
@@ -110,6 +112,14 @@ If you a two-parts game, and want to hold the files in the same disk, you may ru
 * For Spectrum and MSX, the parameter will be added to the '0' at'0.XMB'. So for instance if value is 1, then Maluva will load 1.XMB instead of 0.XMB, if value is 7 then 7.XMB would be loaded, etc. Don't try to use values above 9, it won't work as you expect.
 
 * For C64 and CPC, if value is not zero, then 50 will be added to file names. That means instead of loading 00.XMB, 01.XMB, etc. the files 50.XMB, 51.XMB will be loaded. On C64 instead, of file "00" Maluva will read "50", instead of "01", it will take "51", etc.
+
+### Functión 5: XBEEP <duration> <tone>
+
+* Duration is in 1/50 for second, so duration 50 equals one second.
+* Tone is a value from 48 to 238, which allow playing notes for 8 different octaves. Values above or below will be taken as silence.
+
+For machines not supporting XBEEP, DRC compiler will replace XBEEP with BEEP.
+
 
 <a name='buildDisk'></a>
 ## Building release disks
