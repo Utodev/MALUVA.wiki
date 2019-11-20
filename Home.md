@@ -113,7 +113,7 @@ If you a two-parts game, and want to hold the files in the same disk, you may ru
 
 * For C64 and CPC, if value is not zero, then 50 will be added to file names. That means instead of loading 00.XMB, 01.XMB, etc. the files 50.XMB, 51.XMB will be loaded. On C64 instead, of file "00" Maluva will read "50", instead of "01", it will take "51", etc.
 
-### Functión 5: XBEEP <duration> <tone>
+### Function 5: XBEEP <duration> <tone>
 
 * Duration is in 1/50 for second, so duration 50 equals one second.
 * Tone is a value from 48 to 238, which allow playing notes for 8 different octaves. Values above or below will be taken as silence. 
