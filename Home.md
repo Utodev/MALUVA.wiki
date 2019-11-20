@@ -116,7 +116,22 @@ If you a two-parts game, and want to hold the files in the same disk, you may ru
 ### Functión 5: XBEEP <duration> <tone>
 
 * Duration is in 1/50 for second, so duration 50 equals one second.
-* Tone is a value from 48 to 238, which allow playing notes for 8 different octaves. Values above or below will be taken as silence.
+* Tone is a value from 48 to 238, which allow playing notes for 8 different octaves. Values above or below will be taken as silence. 
+
+Only even values are valid, that is C is 48, C# is 50, D is 52, D# is 64, E is 66, F is 68, etc. If you use an odd value, you will probably just get noise.
+
+For each octave this are the ranges:
+
+| Octave | Range   |
+|---|---------|
+| 1 | 48-70   |
+| 2 | 72-96   |
+| 3 | 98-118  |
+| 4 | 120-142 |
+| 5 | 144-166 |
+| 6 | 168-190 |
+| 7 | 192-214 |
+| 8 | 216-238 |
 
 For machines not supporting XBEEP, DRC compiler will replace XBEEP with BEEP.
 
