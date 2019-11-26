@@ -33,6 +33,8 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 | XPART    |       Yes       |     Yes     |   Yes  |   Yes  | Yes |       Yes      |   Yes  |
 | XBEEP    |     Native      |   Native    |   Yes  | Native | Yes |     Native     |   No   |
 
+Please notice "Native" means the original interpreter already supports a similar feature, so Maluva  does not support it. In most cases, DRC compiler will replace the Xcondacts with normal ones when the target is one machine supporting features natively. 
+
 <a name='UsingMaluva'></a>
 ## Using Maluva Functions with DRC
 
