@@ -46,7 +46,7 @@ To let DRC know you will use Maluva you have to define it as an extern just befo
 #extern "MALUVA"
 /CTL
 ```
-Please notice DRC accepts only a BIN file as parameter for #extern, but if the parameter is "MALUVA" then it will determine which BIN file is used depending on target and subtarget chosen. So for instance, if your target is CPC, then DRC will replace that "MALUVA" with "MLC_CPC.BIN", and if target/subtarget is ZX/PLUS3 then it will replace "MALUVA" with "MLV_P3.BIN". Make sure you have downloaded all BIN files you need from [Maluva release folder](https://github.com/Utodev/MALUVA/tree/master/Release).
+Please notice DRC accepts only a BIN file as parameter for #extern, but if the parameter is "MALUVA" then it will determine which BIN file is used depending on target and subtarget chosen. So for instance, if your target is CPC, then DRC will replace that "MALUVA" with "MLC_CPC.BIN", and if target/subtarget is ZX/PLUS3 then it will replace "MALUVA" with "MLV_P3.BIN". Make sure you have downloaded all BIN files from [latest release](http://www.ngpaws.com/downloads/DAAD/MALUVA/). You can also get the binary files directly from  [Github release folder](https://github.com/Utodev/MALUVA/tree/master/Release), but take in mind there may be development builds there.
 
 ### Function 0 : XPICTURE
 
