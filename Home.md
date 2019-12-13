@@ -137,6 +137,33 @@ For each octave this are the ranges:
 
 For machines not supporting XBEEP, DRC compiler will replace XBEEP with BEEP.
 
+### Function 6: XSPLITSCREEN <upper mode> <lower mode> <hide>
+
+For machines supporting split screen (currently just Amstrad CPC), this condact allows defining which mode will be used for upper screen area, and which mode for lowe screen area. For Amstrad CPC modes can be 0, 1 or 2. Last parameter defines whether the game should blank the screen when loading pictures, what is needed if upper and lower modes are not the same, or there will be some flickering in the screen.
+
+Please notice to used this condact, apart of the extern file, you should include the interrupt handler binary (MLV_CPC_INT.BIN). Your source code should include MALUVA (first) and the interrupt handler, like this:
+
+```
+#extern "MALUVA"
+#int "MLV_CPC_INT.BIN"
+```
+To use this split mode please have this in mind:
+
++ A split screen is a quite hacked mode that requires a lot of control from DAAD to keep, specially if you used different modes in the upper and lower zones.
+
++ The split mode is built so the upper zone (picture) is 96 pixels high and the lowe zone 104 pixels high, but is quite complicated to control the split zone exactly, so it's not recommended having a text area going to close to the picture area, or text can be affected. a Windows starting at ROW 14 is recommended (WINAT 14 0).
+
++ The text size always adapts to lower area mode, so if lower area is mode 2, all text will be printed in mode 2. 
+
++ If you paint text in the upper area, and that area it's not using the same mode the lower area is, text will not look well (as it will be painted as if it was in the lower area mode, but it is not)
+
++ You can change modes during the game, if that is required, but if you don't want too much flickering or strange palette effects you better clear the window completele before changing. Please notice CLS condact clears only text window, so to clear the whole screen you need to enlarge text window, clear screen, and bring back original size.
+
++ If you are going to use mode 1 above, and mode 1 below, just don't include the interrupt handler and don't use XSPLITSCR. Take in mind using the condact without loading the interrupt handler may freeze your game.
+
++ If mode above and below are the same, flickering and glitchest go away, so feel free to ignore all those recommendations, and even not use HIDE=1 when defining the modes.
+
++ You can still use full screen pictures, but it's recommended, unless you know what to do very well, that you have both upper and lower screen modes the same when you want to paint a picture like that (nevermind the mode, but the same for both areas).
 
 <a name='buildDisk'></a>
 ## Building release disks
