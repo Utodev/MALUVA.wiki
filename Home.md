@@ -140,7 +140,7 @@ For machines not supporting XBEEP, DRC compiler will replace XBEEP with BEEP.
 
 ### Function 6: XSPLITSCREEN <upper mode> <lower mode> <hide>
 
-For machines supporting split screen (currently just Amstrad CPC), this condact allows defining which mode will be used for upper screen area, and which mode for lowe screen area. For Amstrad CPC modes can be 0, 1 or 2. Last parameter defines whether the game should blank the screen when loading pictures, what is needed if upper and lower modes are not the same, or there will be some flickering in the screen.
+For machines supporting split screen (currently just Amstrad CPC), this condact allows defining which mode will be used for upper screen area, and which mode for lower screen area. For Amstrad CPC modes can be 0, 1 or 2. Last parameter defines whether the game should blank the screen when loading pictures, what is needed if upper and lower modes are not the same, or there will be some flickering in the screen.
 
 Please notice to used this condact, apart of the extern file, you should include the interrupt handler binary (MLV_CPC_INT.BIN). Your source code should include MALUVA (first) and the interrupt handler, like this:
 
@@ -152,7 +152,7 @@ To use this split mode please have this in mind:
 
 + A split screen is a quite hacked mode that requires a lot of control from DAAD to keep, specially if you used different modes in the upper and lower zones.
 
-+ The split mode is built so the upper zone (picture) is 96 pixels high and the lowe zone 104 pixels high, but is quite complicated to control the split zone exactly, so it's not recommended having a text area going to close to the picture area, or text can be affected. a Windows starting at ROW 14 is recommended (WINAT 14 0).
++ The split mode is built so the upper zone (picture) is 96 pixels high and the lower zone 104 pixels high, but is quite complicated to control the split zone exactly, so it's not recommended having a text area going to close to the picture area, or text can be affected. a Windows starting at ROW 14 is recommended (WINAT 14 0).
 
 + The text size always adapts to lower area mode, so if lower area is mode 2, all text will be printed in mode 2. 
 
