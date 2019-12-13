@@ -152,7 +152,7 @@ To use this split mode please have this in mind:
 
 + A split screen is a quite hacked mode that requires a lot of control from DAAD to keep, specially if you used different modes in the upper and lower zones.
 
-+ The split mode is built so the upper zone (picture) is 96 pixels high and the lower zone 104 pixels high, but is quite complicated to control the split zone exactly, so it's not recommended having a text area going to close to the picture area, or text can be affected. a Windows starting at ROW 14 is recommended (WINAT 14 0).
++ The split mode is built so the upper zone (picture) is 96 pixels high and the lower zone 104 pixels high, but is quite complicated to control the split zone exactly, so it's not recommended having the text area going too close to the picture area, or text can be affected. A window starting at ROW 14 is recommended (WINAT 14 0).
 
 + The text size always adapts to lower area mode, so if lower area is mode 2, all text will be printed in mode 2. 
 
@@ -165,6 +165,8 @@ To use this split mode please have this in mind:
 + If mode above and below are the same, flickering and glitchest go away, so feel free to ignore all those recommendations, and even not use HIDE=1 when defining the modes.
 
 + You can still use full screen pictures, but it's recommended, unless you know what to do very well, that you have both upper and lower screen modes the same when you want to paint a picture like that (nevermind the mode, but the same for both areas).
+
++ Command using the disk (i.e. XLOAD, XSAVE, XMESSAGE) may produce some glitches in screen when upper and lower mode are different, that is normal and cannot be avoided.
 
 <a name='buildDisk'></a>
 ## Building release disks
