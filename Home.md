@@ -39,7 +39,7 @@ Please notice "Native" means the original interpreter already supports a similar
 <a name='UsingMaluva'></a>
 ## Using Maluva Functions with DRC
 
-Although it's possible to use Maluva - at least partially - with old DC compiler, it's much better if you use it with the new compiler: [DRC](https://github.com/Utodev/DRC)
+Although it's possible to use Maluva - at least partially - with old DC compiler, it's much better if you use it with the new compiler: [DRC](https://github.com/Utodev/DRC). Using Maluva with DC it's more complicated and it's not covered in this documentation, as I do myself consider DC obsolete.
 
 To let DRC know you will use Maluva you have to define it as an extern just before the /CTL section:
 
