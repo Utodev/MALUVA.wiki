@@ -51,7 +51,7 @@ Please notice DRC accepts only a BIN file as parameter for #extern, but if the p
 
 ### Function 0 : XPICTURE
 
-DRC soporta el condacto directamente:
+DRC directly supports condact :
 
 `XPICTURE <picno>`
 
