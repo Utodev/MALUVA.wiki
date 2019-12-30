@@ -32,7 +32,7 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 | XMESSAGE  |       Yes       |     Yes     |   Yes  |   Yes  | Yes |       Yes      |   Yes  |
 | XPART     |       Yes       |     Yes     |   Yes  |   Yes  | Yes |       Yes      |   Yes  |
 | XBEEP     |     Native      |   Native    |   Yes  | Native | Yes |     Native     |   No   |
-| XSPLITSCR |       No        |     No      |   Yes  |   No   | No  |       No       |   No   |
+| XSPLITSCR |       No        |     No      |   Yes  |   Yes  | No  |       No       |   No   |
 
 Please notice "Native" means the original interpreter already supports a similar feature, so Maluva  does not support it. In most cases, DRC compiler will replace the Xcondacts with normal ones when the target is one machine supporting features natively. 
 
@@ -138,9 +138,17 @@ For each octave this are the ranges:
 
 For machines not supporting XBEEP, DRC compiler will replace XBEEP with BEEP.
 
-### Function 6: XSPLITSCREEN <upper mode> <lower mode> <hide>
+### Function 6: XSPLITSCREEN <mode>
 
-For machines supporting split screen (currently just Amstrad CPC), this condact allows defining which mode will be used for upper screen area, and which mode for lower screen area. For Amstrad CPC modes can be 0, 1 or 2. Last parameter defines whether the game should blank the screen when loading pictures, what is needed if upper and lower modes are not the same, or there will be some flickering in the screen.
+For machines supporting split screen (currently Amstrad CPC and Commodore 64), this condact allows defining which mode will be used. Please notice the <mode> value has nothing to do with specific video modes in the target machine, but for a given configuration of modes. This is what mode means for each machine:
+
+| target | <mode>| upper half video mode | lowe half video mode
+|-----|---|---------|----------------------|
+| CPC | 0 | 1 | 1 |
+| CPC | 1 | 0 | 1 |
+| CPC | 2 | 2 | 1 |
+| C64 | 0 | HiRes | HiRes |
+| C64 | 1 | Multicolor | Hires |
 
 Please notice to used this condact, apart of the extern file, you should include the interrupt handler binary (MLV_CPC_INT.BIN). Your source code should include MALUVA (first) and the interrupt handler, like this:
 
