@@ -150,7 +150,7 @@ For machines supporting split screen (currently Amstrad CPC and Commodore 64), t
 | C64 | 0 | HiRes | HiRes |
 | C64 | 1 | Multicolor | Hires |
 
-Please notice to used this condact, apart of the extern file, you should include the interrupt handler binary (MLV_CPC_INT.BIN). Your source code should include MALUVA (first) and the interrupt handler, like this:
+Please notice to used this condact in CPc, apart of the extern file, you should include the interrupt handler binary (MLV_CPC_INT.BIN). Your source code should include MALUVA (first) and the interrupt handler, like this:
 
 ```
 #extern "MALUVA"
@@ -162,19 +162,17 @@ To use this split mode please have this in mind:
 
 + The split mode is built so the upper zone (picture) is 96 pixels high and the lower zone 104 pixels high, but is quite complicated to control the split zone exactly, so it's not recommended having the text area going too close to the picture area, or text can be affected. A window starting at ROW 14 is recommended (WINAT 14 0).
 
-+ The text size always adapts to lower area mode, so if lower area is mode 2, all text will be printed in mode 2. 
-
 + If you paint text in the upper area, and that area it's not using the same mode the lower area is, text will not look well (as it will be painted as if it was in the lower area mode, but it is not)
 
 + You can change modes during the game, if that is required, but if you don't want too much flickering or strange palette effects you better clear the window completele before changing. Please notice CLS condact clears only text window, so to clear the whole screen you need to enlarge text window, clear screen, and bring back original size.
 
-+ If you are going to use mode 1 above, and mode 1 below, just don't include the interrupt handler and don't use XSPLITSCR. Take in mind using the condact without loading the interrupt handler may freeze your game.
-
-+ If mode above and below are the same, flickering and glitchest go away, so feel free to ignore all those recommendations, and even not use HIDE=1 when defining the modes.
++ If you are going to use standard DAAD mode just don't use XSPLITSCR. Take in mind using the condact in CPC without loading the interrupt handler may freeze your game.
 
 + You can still use full screen pictures, but it's recommended, unless you know what to do very well, that you have both upper and lower screen modes the same when you want to paint a picture like that (nevermind the mode, but the same for both areas).
 
-+ Command using the disk (i.e. XLOAD, XSAVE, XMESSAGE) may produce some glitches in screen when upper and lower mode are different, that is normal and cannot be avoided.
++ Command using the disk (i.e. XLOAD, XSAVE, XMESSAGE) may produce some glitches in screen when upper and lower mode are different, that is normal and cannot be avoided. In C64, as the disk is quite slow, the effect is very clear, so we decided that Maluva would hide the screen completely while showing XMESSAGE. 
+
+Hiding the screen cannot be done while saving/loading cause save/load are native to the C64 interpreter, so there is nothing you can do to avoid the way it looks, except clearing the picture or loading a blank picture when saving.
 
 <a name='buildDisk'></a>
 ## Building release disks
