@@ -174,6 +174,8 @@ To use this split mode please have this in mind:
 
 Hiding the screen cannot be done while saving/loading cause save/load are native to the C64 interpreter, so there is nothing you can do to avoid the way it looks, except clearing the picture or loading a blank picture when saving.
 
+ + In C64, the loading/saving time is sometimes too long, and the split screen code gets desychronized. So it's highly recommended to use XSPLITSCREEN just after save/load to ensure the synchronization works fine.
+
 <a name='buildDisk'></a>
 ## Building release disks
 
