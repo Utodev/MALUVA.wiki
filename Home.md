@@ -146,11 +146,11 @@ For machines supporting split screen (currently Amstrad CPC and Commodore 64), t
 
 | target | <mode>| upper half video mode | lowe half video mode
 |-----|---|---------|----------------------|
-| CPC | 0 | 1 | 1 |
-| CPC | 1 | 0 | 1 |
-| CPC | 2 | 2 | 1 |
-| C64 | 0 | HiRes | HiRes |
-| C64 | 1 | Multicolor | Hires |
+| CPC | 0 | CPC Mode 1 | CPC Mode 1 |
+| CPC | 1 | CPC Mode 0 | CPC Mode 1 |
+| CPC | 2 | CPC Mode 2 | CPC Mode 1 |
+| C64 | 0 | C64 HiRes | C64 HiRes |
+| C64 | 1 | C64 Multicolor | C64 Hires |
 
 Please notice to used this condact in CPc, apart of the extern file, you should include the interrupt handler binary (MLV_CPC_INT.BIN). Your source code should include MALUVA (first) and the interrupt handler, like this:
 
