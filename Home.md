@@ -4,6 +4,7 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 * [Which functions are provided by Maluva?](#Functions)
 * [Which functions are implemented for each platform?](#FunctionsPerPlatform)
 * [Using Maluva Functions with DRC](#UsingMaluva)
+* [Error reporting](#Error)
 * [Building release disks](#buildDisk)
 * [What does Maluva mean?](#Maluva)
 
@@ -209,6 +210,42 @@ But as SYNONYM was executed and DAAD considers something has been done, when the
 For this case and others were, despite something having been done, you don't want the "done" status to remain set, you can use XUNDONE, which will clear the "done" flag.
 
 Pleas notice there is no XDONE or similar to activate he DONE flag, cause you can activate it by running any action condact. If you want a condact which does nothing, you can use "GOTO @38".
+
+<a name="Error"></a>
+## Error reporting
+
+Some Maluva functions may fail cause of external reasons. For instance, reading a picture from disk by XPICTURE may fail cause the file is not there, cause he user extracted the disk, etc. Maluva does nothing in those cases, at least apparently, so if for instance a picture is not there, no picture will be loaded, and if the XMessage file is not there, the message won't be shown but nothing else.
+
+But Maluva does something: when a call to Maluva fails, the 7th bit of flag 20 is set, when it suceeds, the 7th bit of flag 20 is cleared. In other words, if after a XPICTURE call you do "GT 20 127", that condition will suceeed if the picture failed to load. That way, you can check and display a message (i.e. Warning: image not found, please insert disk):
+
+```
+_ _ XPICTURE @38
+    GT 20 127
+    MESSAGE "Warning: image not found, please insert disk"
+
+```
+
+or even this if you want to wait until the disk is inserted
+
+```
+_ _ XPICTURE @38
+    GT 20 127
+    MESSAGE "Warning: image not found, please insert disk and press any key"
+    ANYKEY
+    SKIP -1
+
+```
+
+On the other hand, Maluva can also report errors via de "done" flag status. If you set bit 0 of flag 20 (LET 20 1), Maluva, apart of saving result to flag 20, will also update the internal "done" flag accordingly, so if the call succeeds, the done status will be set but if not the done status will remain as it was when the call was executed. That way you can use ISDONE or ISNDONE after Maluva call. For instance, if in the initizalition process you have done that LET 20 1, you can later:
+
+```
+> _ _ AT 200
+      XPICTURE 120
+      ISNDONE
+      MESSAGE "Error: picture not found, please insert disk"
+```
+
+
 
 <a name='buildDisk'></a>
 ## Building release disks
