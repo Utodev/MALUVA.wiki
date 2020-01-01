@@ -177,6 +177,39 @@ Hiding the screen cannot be done while saving/loading cause save/load are native
 
  + In C64, the loading/saving time is sometimes too long, and the split screen code gets desychronized. So it's highly recommended to use XSPLITSCREEN just after save/load to ensure the synchronization works fine.
 
+### Function 7: XUNDONE 
+
+XUNDONE changes the "done" status to not done. Every time DAAD executes an action, the internal interpreter status of "done" is set. That means if ISDONE or ISNDONE conditions are executed, they will succeed or not accordingly.
+
+Please notice unlike NOTDONE, XUNDONE just clears the done status, but doesn't go to the end of the current process.
+
+There are cases where even when an action is executed in a process, we don't want to consider the process "done". An clear example is the SYNONYM action. If you write an entry like this, so TURN ON LIGHT it's synonym to SWITCH ON, as soon as SYNONYM is executed, the internal status is already "done".
+
+```
+> TURN LIGHT
+    SYNONYM SWITCH _
+```
+
+If later you write this entry, it may happen if the user forgot to type "ON", as PREP will fail, the entry won't be succesful:
+
+```
+ SWITCH _
+ PREP ON
+ MESSAGE "You turn on the lights."
+ DONE
+```
+
+But as SYNONYM was executed and DAAD considers something has been done, when the response table ends, as status is "done", there won't be a "I don't understand" or "You can't do that message", just nothing, so the game will look like this:
+
+```
+> TURN LIGHT
+> (next prompt)
+```
+
+For this case and others were, despite something having been done, you don't want the "done" status to remain set, you can use XUNDONE, which will clear the "done" flag.
+
+Pleas notice there is no XDONE or similar to activate he DONE flag, cause you can activate it by running any action condact. If you want a condact which does nothing, you can use "GOTO @38".
+
 <a name='buildDisk'></a>
 ## Building release disks
 
