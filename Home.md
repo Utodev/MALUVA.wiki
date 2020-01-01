@@ -144,7 +144,7 @@ For machines not supporting XBEEP, DRC compiler will replace XBEEP with BEEP.
 
 For machines supporting split screen (currently Amstrad CPC and Commodore 64), this condact allows defining which mode will be used. Please notice the <mode> value has nothing to do with specific video modes in the target machine, but for a given configuration of modes. This is what mode means for each machine:
 
-| target | <mode>| upper half video mode | lowe half video mode
+| target | <mode>| upper half video mode | lower half video mode
 |-----|---|---------|----------------------|
 | CPC | 0 | CPC Mode 1 | CPC Mode 1 |
 | CPC | 1 | CPC Mode 0 | CPC Mode 1 |
