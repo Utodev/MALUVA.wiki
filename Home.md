@@ -22,6 +22,10 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 
 * Maluva has a replacement for BEEP for some machines where BEEP condact was not supported. That also helps using XPLAY feature if you use the DRC compiler for DAAD, althoug XPLAY is not a Maluva function.
 
+* Maluva can make split screen  (one video mode in the upper half of screen, one video mode in the lower half) in CPC and C64, which have modes that are very intersting for this feature.
+
+* Maluva can revert the "done" status set by the execution of an action condact.
+
 <a name='FunctionsPerPlatform'></a>
 ## Which functions are implemented for each platform?
 
