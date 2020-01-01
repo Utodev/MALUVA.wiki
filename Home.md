@@ -7,6 +7,7 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 * [Error reporting](#Error)
 * [Building release disks](#buildDisk)
 * [What does Maluva mean?](#Maluva)
+* [Why all new condacts start with an X?](#X)
 
 
 <a name='Functions'></a>
@@ -266,3 +267,8 @@ There are several methods to build your final disks using Maluva, please follow 
 
 Maluva is not a an acronym, nor has an special meaning, it's just a tribute to first adventure made with DAAD, which was a free version of "Adventure", named "La Aventura Original". One of the NPCs in that game was a dwarf named "Maluva", some kind of shortening of spanish expression "tener mala uva", which is somehow similar to being unkind, unpleasant, or in the end, to be a nasty piece of work. Unlike the dwarf, the current Maluva extension is not , of course, any of that.
 
+
+<a name='X'></a>
+## Why all new condacts start with an X?
+
+The leading X  in the new condacts just mean eXtra, as they are additional or extra condacts. Also, there is no standard condact in DAAD starting with an X, so it was convenient.
