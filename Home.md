@@ -30,16 +30,16 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 <a name='FunctionsPerPlatform'></a>
 ## Which functions are implemented for each platform?
 
-|           | Spectrum ESXDOS | Spectrum +3 |   CPC  |   C64 / Plus4  | MSX | Spectrum  Next |   PCW  |
-|-----------|:---------------:|:-----------:|:------:|:------:|:---:|:--------------:|:------:|
-| XPICTURE  |       Yes       |     Yes     |   Yes  |   Yes  | Yes |       Yes      | Native |
-| XSAVE     |       Yes       |     Yes     | Native | Native | Yes |       Yes      | Native |
-| XLOAD     |       Yes       |     Yes     | Native | Native | Yes |       Yes      | Native |
-| XMESSAGE  |       Yes       |     Yes     |   Yes  |   Yes  | Yes |       Yes      |   Yes  |
-| XPART     |       Yes       |     Yes     |   Yes  |   Yes  | Yes |       Yes      |   Yes  |
-| XBEEP     |     Native      |   Native    |   Yes  | Native | Yes |     Native     |   No   |
-| XSPLITSCR |       No        |     No      |   Yes  |   Yes  | No  |       No       |   No   |
-| XUNDONE   |       Yes       |     Yes     |   Yes  |   Yes  | Yes |       Yes      |   Yes  |
+|           | Spectrum ESXDOS | Spectrum +3 |   CPC  |   C64  | Plus/4 | MSX | Spectrum  Next |   PCW  |
+|-----------|:---------------:|:-----------:|:------:|:------:|:------:|:---:|:--------------:|:------:|
+| XPICTURE  |       Yes       |     Yes     |   Yes  |   Yes  |   Yes  | Yes |       Yes      | Native |
+| XSAVE     |       Yes       |     Yes     | Native | Native | Native | Yes |       Yes      | Native |
+| XLOAD     |       Yes       |     Yes     | Native | Native | Native | Yes |       Yes      | Native |
+| XMESSAGE  |       Yes       |     Yes     |   Yes  |   Yes  |   Yes  | Yes |       Yes      |   Yes  |
+| XPART     |       Yes       |     Yes     |   Yes  |   Yes  |   Yes  | Yes |       Yes      |   Yes  |
+| XBEEP     |     Native      |   Native    |   Yes  | Native | Native | Yes |     Native     |   No   |
+| XSPLITSCR |       No        |     No      |   Yes  |   Yes  |   No   | No  |       No       |   No   |
+| XUNDONE   |       Yes       |     Yes     |   Yes  |   Yes  |   Yes  | Yes |       Yes      |   Yes  |
 
 Please notice "Native" means the original interpreter already supports a similar feature, so Maluva  does not support it. In most cases, DRC compiler will replace the Xcondacts with normal ones when the target is one machine supporting features natively. 
 
