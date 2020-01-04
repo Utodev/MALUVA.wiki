@@ -257,7 +257,7 @@ On the other hand, Maluva can also report errors via de "done" flag status. If y
 <a name='buildDisk'></a>
 ## Building release disks
 
-There are several methods to build your final disks using Maluva, please follow the links for detailed explanation:
+There are several methods to build your final disks using Maluva, please follow the links for detailed explanation. Please notice these notes and the disks linked consider you will use Maluva XPICTURE for graphics, but the disks and procedures can be used exactly the same if your game doesn't have graphics. In case you game has vector graphics, you should replace the graphics database in the disks.
 
 * [[Building MSX disks]]
 * [[Building CPC disks]]
