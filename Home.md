@@ -263,6 +263,7 @@ There are several methods to build your final disks using Maluva, please follow 
 * [[Building CPC disks]]
 * [[Building C64 disks]]
 * [[Building ZX Spectrum disks]]
+* [[Building Commodore Plus/4 disks]]
 
 <a name='Maluva'></a>
 ## What does Maluva mean?
