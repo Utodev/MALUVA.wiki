@@ -8,6 +8,7 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 * [Building release disks](#buildDisk)
 * [What does Maluva mean?](#Maluva)
 * [Why all new condacts start with an X?](#X)
+* [Can I use Maluva with old DC compiler?](#DC)
 
 
 <a name='Functions'></a>
@@ -275,3 +276,26 @@ Maluva is not a an acronym, nor has an special meaning, it's just a tribute to f
 ## Why all new condacts start with an X?
 
 The leading X  in the new condacts just mean eXtra, as they are additional or extra condacts. Also, there is no standard condact in DAAD starting with an X, so it was convenient.
+
+<a name='DC'></a>
+## Can I use Maluva with old DC compiler?
+
+But... why use DC? DC requires dosbox to run, handling output is complicated, generates bigger DDB files and has less features than DRC.
+
+Anyway, as there are some few advantages of DC over DRC, or maybe because you discovered Maluva when you have already typed most of your adventure in the old SCE format, here are some notes to use Maluva with DC:
+
++ Check DAAD Manual about how to include #extern and #int binaries
++ To call the Maluva functions, replace Xcondacts calls with EXTERN condact this way:
+
+| DRC | DC|
+|-----|---|
+| XPICTURE x | EXTERN x 0 |
+| XLOAD | EXTERN 0 1 |
+| XSAVE | EXTERN 0 2 |
+| XMESSAGE | No way |
+| XPART  x | EXTERN x 4 |
+| XBEEP x y | EXTERN x 5 + #DB y |
+| XSPLITSCR x | EXTERN x 6 |
+| XUNDONE | EXTERN x 7 |
+
+
