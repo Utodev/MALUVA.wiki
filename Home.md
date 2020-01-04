@@ -41,6 +41,8 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 | XSPLITSCR |  No       |  No    |   Yes  |   Yes  |   No   | No  |    No   |   No   |
 | XUNDONE   |  Yes      |  Yes   |   Yes  |   Yes  |   Yes  | Yes |    Yes  |   Yes  |
 
++ ZX stands for ZX Spectrum, CPC for Amstrad CPC, C64 for  Commodore 64, Plus/4 for Commodore Plus/4, ZX Next refers to ZX Spectrum Next and PCW means Amstrad PCW.
+
 Please notice "Native" means the original interpreter already supports a similar feature, so Maluva  does not support it. In most cases, DRC compiler will replace the Xcondacts with normal ones when the target is one machine supporting features natively. 
 
 <a name='UsingMaluva'></a>
