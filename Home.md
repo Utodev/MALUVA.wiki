@@ -300,6 +300,6 @@ Anyway, as there are some few advantages of DC over DRC, or maybe because you di
 | XUNDONE | EXTERN x 7 |
 
 
-<a name='donate'</a>
+<a name='donate'></a>
 ## Support me
 Well, honestly I do this for fun, so I don't really need support. I enjoy every minute I work in these kind of tools, and when I don't enjoy it, I just don't do it. If anyway you want to support me somehow you can send me a copy of your games (either digital or physical), or as last option, just [buy me a beer](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=csanchez71%40gmail.com&item_name=Beer&currency_code=EUR&source=url) via paypal donation.
