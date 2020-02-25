@@ -234,9 +234,9 @@ This is a Spectrum Next exclusive function, which disables layer 2 pictures. As 
 This Spectrum Next exclusive function, does the same as XLY2DIS, but after disabling the picture makes a soft reset. The reason behind this function is if you use END condact to finish a Next game, it makes a reset without disabling the layer2, and a reset does not clear the layer 2, so you may find the game resets but the picture is still there beside your Next menu. To avoid that, it's recommended to avoid using END, and replace it with a combination of INKEY and this function. This code replaces END
 
 ````
-;#define yesScancode 115 // Spanish "s"
-#define yesScancode 
-#define noScancode 110
+;#define yesScancode 115 ; Spanish "s"
+#define yesScancode 121 ; English "y"
+#define noScancode 110  ; "n"
 
 > _     _       SYSMESS 13 ; Another try?
                 NEWLINE
