@@ -227,11 +227,11 @@ Pleas notice there is no XDONE or similar to activate he DONE flag, cause you ca
 
 ### Function 8: XLY2DIS
 
-This is a Spectrum Next exclusive function, which disables layer 2 pictures. As in Spectrum Next games the pictures are painted in layer 2, DAAD cannot delete them with CLS. To allow the author to remove the pictures you can call this Maluva function. Please notice the picture is not actually deleted, just hidden, so if you paint another picture the layer will be visible again, and if the new picture is smaller than the previous one, the remainings of the old one will be there.
+This is a Spectrum Next exclusive function, stands for LaYer 2 DISable, which disables layer 2 pictures. As in Spectrum Next games the pictures are painted in layer 2, DAAD cannot delete them with CLS. To allow the author to remove the pictures you can call this Maluva function. Please notice the picture is not actually deleted, just hidden, so if you paint another picture the layer will be visible again, and if the new picture is smaller than the previous one, the remainings of the old one will be there.
 
-### Function 8: XLY2RST
+### Function 9: XLY2RST
 
-This Spectrum Next exclusive function, does the same as XLY2DIS, but after disabling the picture makes a soft reset. The reason behind this function is if you use END condact to finish a Next game, it makes a reset without disabling the layer2, and a reset does not clear the layer 2, so you may find the game resets but the picture is still there beside your Next menu. To avoid that, it's recommended to avoid using END, and replace it with a combination of INKEY and this function. This code replaces END
+This Spectrum Next exclusive function, stands for  LaYer2 ReSeT, does the same as XLY2DIS, but after disabling the picture makes a soft reset. The reason behind this function is if you use END condact to finish a Next game, it makes a reset without disabling the layer2, and a reset does not clear the layer 2, so you may find the game resets but the picture is still there beside your Next menu. To avoid that, it's recommended to avoid using END, and replace it with a combination of INKEY and this function. This code replaces END
 
 ````
 ;#define yesScancode 115 ; Spanish "s"
