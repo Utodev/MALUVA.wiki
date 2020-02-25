@@ -29,6 +29,8 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 
 * Maluva can revert the "done" status set by the execution of an action condact. XUNDONE is used for that.
 
+* Maluva has also two specific Spectrum Next functions XLY2OFF y XLY2RST, which are explained below.
+
 <a name='FunctionsPerPlatform'></a>
 ## Which functions are implemented for each platform?
 
@@ -42,6 +44,9 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 | XBEEP     | Native    | Native |   Yes  | Native | Native | Yes |  Native |   No   |
 | XSPLITSCR |  No       |  No    |   Yes  |   Yes  |   No   | No  |    No   |   No   |
 | XUNDONE   |  Yes      |  Yes   |   Yes  |   Yes  |   Yes  | Yes |    Yes  |   Yes  |
+| XLY2OFF   |  No       |  No    |   No   |   No   |   No   | No  |    Yes  |   No   |
+| XLY2RST   |  No       |  No    |   No   |   No   |   No   | No  |    Yes  |   No   |
+
 
 + ZX stands for ZX Spectrum, CPC for Amstrad CPC, C64 for  Commodore 64, Plus/4 for Commodore Plus/4, ZX Next refers to ZX Spectrum Next and PCW means Amstrad PCW.
 
@@ -219,6 +224,40 @@ But as SYNONYM was executed and DAAD considers something has been done, when the
 For this case and others were, despite something having been done, you don't want the "done" status to remain set, you can use XUNDONE, which will clear the "done" flag.
 
 Pleas notice there is no XDONE or similar to activate he DONE flag, cause you can activate it by running any action condact. If you want a condact which does nothing, you can use "GOTO @38".
+
+### Function 8: XLY2DIS
+
+This is a Spectrum Next exclusive function, which disables layer 2 pictures. As in Spectrum Next games the pictures are painted in layer 2, DAAD cannot delete them with CLS. To allow the author to remove the pictures you can call this Maluva function. Please notice the picture is not actually deleted, just hidden, so if you paint another picture the layer will be visible again, and if the new picture is smaller than the previous one, the remainings of the old one will be there.
+
+### Function 8: XLY2RST
+
+This Spectrum Next exclusive function, does the same as XLY2DIS, but after disabling the picture makes a soft reset. The reason behind this function is if you use END condact to finish a Next game, it makes a reset without disabling the layer2, and a reset does not clear the layer 2, so you may find the game resets but the picture is still there beside your Next menu. To avoid that, it's recommended to avoid using END, and replace it with a combination of INKEY and this function. This code replaces END
+
+````
+;#define yesScancode 115 // Spanish "s"
+#define yesScancode 
+#define noScancode 110
+
+> _     _       SYSMESS 13 ; Another try?
+                NEWLINE
+                NEWLINE
+
+> _     _       INKEY 
+                SKIP 1  ; Something pressed
+
+> _     _       SKIP -2 ; Nothing pressed, wait for keypress
+
+
+> _     _       EQ 60 yesScancode
+                GOTO 0
+                RESTART    
+
+> _     _       EQ 60 noScancode
+                XLY2RST          ; Next cleanup and machine reset
+                
+> _     _       SKIP -5  ; neither "n" nor "y" pressed
+
+````
 
 <a name="Error"></a>
 ## Error reporting
