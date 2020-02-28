@@ -29,7 +29,7 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 
 * Maluva can revert the "done" status set by the execution of an action condact. XUNDONE is used for that.
 
-* Maluva has also two specific Spectrum Next functions XLY2OFF y XLY2RST, which are explained below.
+* Maluva has also two specific Spectrum Next functions XNEXTCLS, XNEXTSPEED y XNEXTRST, which are explained below.
 
 <a name='FunctionsPerPlatform'></a>
 ## Which functions are implemented for each platform?
@@ -44,8 +44,9 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 | XBEEP     | Native    | Native |   Yes  | Native | Native | Yes |  Native |   No   |
 | XSPLITSCR |  No       |  No    |   Yes  |   Yes  |   No   | No  |    No   |   No   |
 | XUNDONE   |  Yes      |  Yes   |   Yes  |   Yes  |   Yes  | Yes |    Yes  |   Yes  |
-| XLY2OFF   |  No       |  No    |   No   |   No   |   No   | No  |    Yes  |   No   |
-| XLY2RST   |  No       |  No    |   No   |   No   |   No   | No  |    Yes  |   No   |
+| XNEXTCLS  |  No       |  No    |   No   |   No   |   No   | No  |    Yes  |   No   |
+| XNEXTRST  |  No       |  No    |   No   |   No   |   No   | No  |    Yes  |   No   |
+| XNEXTSPEED|  No       |  No    |   No   |   No   |   No   | No  |    Yes  |   No   |
 
 
 + ZX stands for ZX Spectrum, CPC for Amstrad CPC, C64 for  Commodore 64, Plus/4 for Commodore Plus/4, ZX Next refers to ZX Spectrum Next and PCW means Amstrad PCW.
