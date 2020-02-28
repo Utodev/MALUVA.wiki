@@ -226,13 +226,13 @@ For this case and others were, despite something having been done, you don't wan
 
 Pleas notice there is no XDONE or similar to activate he DONE flag, cause you can activate it by running any action condact. If you want a condact which does nothing, you can use "GOTO @38".
 
-### Function 8: XLY2DIS
+### Function 8: XNEXTCLS
 
-This is a Spectrum Next exclusive function, stands for LaYer 2 DISable, which disables layer 2 pictures. As in Spectrum Next games the pictures are painted in layer 2, DAAD cannot delete them with CLS. To allow the author to remove the pictures you can call this Maluva function. Please notice the picture is not actually deleted, just hidden, so if you paint another picture the layer will be visible again, and if the new picture is smaller than the previous one, the remainings of the old one will be there.
+This is a Spectrum Next exclusive function,  which clears and disables layer 2. As in Spectrum Next games the pictures are painted in layer 2, DAAD cannot delete them with CLS. To allow the author to remove the pictures you can call this Maluva function. 
 
-### Function 9: XLY2RST
+### Function 9: XNEXTRST
 
-This Spectrum Next exclusive function, stands for  LaYer2 ReSeT, does the same as XLY2DIS, but after disabling the picture makes a soft reset. The reason behind this function is if you use END condact to finish a Next game, it makes a reset without disabling the layer2, and a reset does not clear the layer 2, so you may find the game resets but the picture is still there beside your Next menu. To avoid that, it's recommended to avoid using END, and replace it with a combination of INKEY and this function. This code replaces END
+This Spectrum Next exclusive function, just makes a soft reset. The reason behind this function is if you use END condact to finish a Next game, it makes a reset without clearing and disabling the layer2, so you may find the game resets but the picture is still there beside your Next menu. To avoid that, it's recommended to avoid using END, and replace it with a combination of INKEY and this function. This code replaces END
 
 ````
 ;#define yesScancode 115 ; Spanish "s"
@@ -254,11 +254,15 @@ This Spectrum Next exclusive function, stands for  LaYer2 ReSeT, does the same a
                 RESTART    
 
 > _     _       EQ 60 noScancode
-                XLY2RST          ; Next cleanup and machine reset
+                XNEXTCLS
+                XNEXTRST          ; Next cleanup and machine reset
                 
 > _     _       SKIP -5  ; neither "n" nor "y" pressed
 
 ````
+### Function 10: XNEXTSPEED value
+
+This function allows you to set Next CPU Speed. Value can be any value in the 0-3 range, so 0 is 3.5Mhz, 1 is 7Mhz, 2 is 14Mhz and 3 is 28Mhz. Increasing the speed makes the game text be printed faster, and helps a lot with image loading. Sadly, original BEEP implementation in the ZX Spectrum interpreter is also speed up, so please make sure you restore standard speed before a BEEP or it will sound at a higher frequency (sharper).
 
 <a name="Error"></a>
 ## Error reporting
