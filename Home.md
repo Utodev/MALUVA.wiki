@@ -265,9 +265,9 @@ This Spectrum Next exclusive function, just makes a soft reset. The reason behin
 ````
 ### Function 10: XSPEED value
 
-This function allows you to set CPU Speed in ZX-Uno and ZX Spectrum  Next targets. Value can be any value in the 0-3 range for ZX Spectrum Next, so 0 is 3.5Mhz, 1 is 7Mhz, 2 is 14Mhz and 3 is 28Mhz. For ZX-Uno, only 0 and 1 are valid, for 3.5 and 7Mhz.  Despite ZX-Uno does also support 14 and 28Mhz, the timing required to keep Timex mode on top and normal mode below is affected, and we have prefered to avoid increasing Maluva size to fix that, as anyway, 7Mhz for a text adventure is fast enough.
+This function allows you to set CPU Speed in ZX-Uno and ZX Spectrum  Next targets. Value can be 0 or 1, so 0 is 3.5Mhz and  1 is 7Mhz. Although both machines support faster speeds, they do sometimes interfere with some Maluva features, so we've kept 7Mhz as safe speed.
 
-Increasing the speed makes the game text be printed faster, and helps a lot with image loading. Sadly, original BEEP implementation in the ZX Spectrum interpreter is also speed up, so please make sure you restore standard speed before a BEEP or it will sound at a higher frequency (sharper).
+Increasing the speed makes the game text be printed faster, and helps a lot with image loading. Sadly, original BEEP implementation in the ZX Spectrum interpreter is also speed up, so please make sure you restore standard speed before a BEEP or XPLAY, or it will sound at a higher frequency (sharper).
 
 <a name="Error"></a>
 ## Error reporting
