@@ -29,24 +29,26 @@ Maluva is a DAAD extension which can be loaded so DAAD has new features not incl
 
 * Maluva can revert the "done" status set by the execution of an action condact. XUNDONE is used for that.
 
-* Maluva has also two specific Spectrum Next functions XNEXTCLS, XNEXTSPEED y XNEXTRST, which are explained below.
+* Maluva has  function specific for ZX Spectrum Next and ZX-Uno: XSPEED, which is explained below.
+
+* Maluva has also two specific Spectrum Next functions XNEXTCLS y XNEXTRST, which are explained below.
 
 <a name='FunctionsPerPlatform'></a>
 ## Which functions are implemented for each platform?
 
-|           | ZX ESXDOS | ZX +3  |   CPC  |   C64  | Plus/4 | MSX | ZX Next |   PCW  |
-|-----------|:---------:|:------:|:------:|:------:|:------:|:---:|:-------:|:------:|
-| XPICTURE  |  Yes      | Yes    |   Yes  |   Yes  |   Yes  | Yes |    Yes  | Native |
-| XSAVE     |  Yes      | Yes    | Native | Native | Native | Yes |    Yes  | Native |
-| XLOAD     |  Yes      | Yes    | Native | Native | Native | Yes |    Yes  | Native |
-| XMESSAGE  |  Yes      | Yes    |   Yes  |   Yes  |   Yes  | Yes |    Yes  |   Yes  |
-| XPART     |  Yes      | Yes    |   Yes  |   Yes  |   Yes  | Yes |    Yes  |   Yes  |
-| XBEEP     | Native    | Native |   Yes  | Native | Native | Yes |  Native |   No   |
-| XSPLITSCR |  No       |  No    |   Yes  |   Yes  |   No   | No  |    No   |   No   |
-| XUNDONE   |  Yes      |  Yes   |   Yes  |   Yes  |   Yes  | Yes |    Yes  |   Yes  |
-| XNEXTCLS  |  No       |  No    |   No   |   No   |   No   | No  |    Yes  |   No   |
-| XNEXTRST  |  No       |  No    |   No   |   No   |   No   | No  |    Yes  |   No   |
-| XNEXTSPEED|  No       |  No    |   No   |   No   |   No   | No  |    Yes  |   No   |
+|           | ZX ESXDOS | ZX +3  |   CPC  |   C64  | Plus/4 | MSX | ZX Next | ZX Uno  |   PCW  |
+|-----------|:---------:|:------:|:------:|:------:|:------:|:---:|:-------:|:-------:|:------:|
+| XPICTURE  |  Yes      | Yes    |   Yes  |   Yes  |   Yes  | Yes |    Yes  |    Yes  | Native |
+| XSAVE     |  Yes      | Yes    | Native | Native | Native | Yes |    Yes  |    Yes  | Native |
+| XLOAD     |  Yes      | Yes    | Native | Native | Native | Yes |    Yes  |    Yes  | Native |
+| XMESSAGE  |  Yes      | Yes    |   Yes  |   Yes  |   Yes  | Yes |    Yes  |    Yes  |   Yes  |
+| XPART     |  Yes      | Yes    |   Yes  |   Yes  |   Yes  | Yes |    Yes  |    Yes  |   Yes  |
+| XBEEP     | Native    | Native |   Yes  | Native | Native | Yes |  Native |  Native |   No   |
+| XSPLITSCR |  No       |  No    |   Yes  |   Yes  |   No   | No  |    No   |    Yes  |   No   |
+| XUNDONE   |  Yes      |  Yes   |   Yes  |   Yes  |   Yes  | Yes |    Yes  |    Yes  |   Yes  |
+| XNEXTCLS  |  No       |  No    |   No   |   No   |   No   | No  |    Yes  |    No   |   No   |
+| XNEXTRST  |  No       |  No    |   No   |   No   |   No   | No  |    Yes  |    No   |   No   |
+| XSPEED    |  No       |  No    |   No   |   No   |   No   | No  |    Yes  |    Yes  |   No   |
 
 
 + ZX stands for ZX Spectrum, CPC for Amstrad CPC, C64 for  Commodore 64, Plus/4 for Commodore Plus/4, ZX Next refers to ZX Spectrum Next and PCW means Amstrad PCW.
@@ -91,6 +93,7 @@ Where nnn is the picture number with three digits (i.e. 001, 067 or 212) and ext
 * MS2: for MSX (001.MS2, 067.MS2, 212.MS2)
 * CPC: for CPC (001.CPC, 067.CPC, 212.CPC)
 * 64: for Commodore 64. Important note: Commodore 64 files should not have the dot to separate number and extension (00164, 06764 and 212).
+* UNO: for ZX-Uno (001.UNO, 067.UNO, 212.UNO)
 
 To create the files required you should use [[SC2DAAD]] utility, avaliable in the Maluva package.
 
@@ -260,9 +263,11 @@ This Spectrum Next exclusive function, just makes a soft reset. The reason behin
 > _     _       SKIP -5  ; neither "n" nor "y" pressed
 
 ````
-### Function 10: XNEXTSPEED value
+### Function 10: XSPEED value
 
-This function allows you to set Next CPU Speed. Value can be any value in the 0-3 range, so 0 is 3.5Mhz, 1 is 7Mhz, 2 is 14Mhz and 3 is 28Mhz. Increasing the speed makes the game text be printed faster, and helps a lot with image loading. Sadly, original BEEP implementation in the ZX Spectrum interpreter is also speed up, so please make sure you restore standard speed before a BEEP or it will sound at a higher frequency (sharper).
+This function allows you to set CPU Speed in ZX-Uno and ZX Spectrum  Next targets. Value can be any value in the 0-3 range for ZX Spectrum Next, so 0 is 3.5Mhz, 1 is 7Mhz, 2 is 14Mhz and 3 is 28Mhz. For ZX-Uno, only 0 and 1 are valid, for 3.5 and 7Mhz.  Despite ZX-Uno does also support 14 and 28Mhz, the timing required to keep Timex mode on top and normal mode below is affected, and we have prefered to avoid increasing Maluva size to fix that, as anyway, 7Mhz for a text adventure is fast enough.
+
+Increasing the speed makes the game text be printed faster, and helps a lot with image loading. Sadly, original BEEP implementation in the ZX Spectrum interpreter is also speed up, so please make sure you restore standard speed before a BEEP or it will sound at a higher frequency (sharper).
 
 <a name="Error"></a>
 ## Error reporting
