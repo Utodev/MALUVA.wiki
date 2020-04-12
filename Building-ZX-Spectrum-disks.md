@@ -3,6 +3,7 @@ You can create different packages for ZX Spectrum, depending on target:
 * [Spectrum +3 ](#plus3)
 * [Spectrum DivMMC/DivIDE ESXDOS](#esxdos)
 * [Spectrum Next](#next)
+* [ZX- Uno](#zxuno)
 
 <a name="plus3"></a>
 ## Spectrum +3
@@ -57,3 +58,8 @@ You will find the interpreters files following [this link](http://www.ngpaws.com
 ## Spectrum Next
 
 Spectrum Next is ESXDOS compatible, so basically the procedure is the same than DivMMC/IDE one. Just make sure you use the DDB file generated with target "zx" and subtarget "next" in DRC.
+
+<a name="zxuno"></a>
+## ZX-Uno
+
+ZX-Uno is ESXDOS compatible, so basically the procedure is the same than DivMMC/IDE one. Just make sure you use the DDB file generated with target "zx" and subtarget "uno" in DRC.
