@@ -169,6 +169,8 @@ For machines supporting split screen (currently Amstrad CPC and Commodore 64), t
 | CPC | 2 | CPC Mode 2 | CPC Mode 1 |
 | C64 | 0 | C64 HiRes | C64 HiRes |
 | C64 | 1 | C64 Multicolor | C64 Hires |
+| ZXUno | 0 | Standard | Standard | 
+| ZXUno | 1 | Timex HiColor | Standard | 
 
 Please notice to used this condact in CPc, apart of the extern file, you should include the interrupt handler binary (MLV_CPC_INT.BIN). Your source code should include MALUVA (first) and the interrupt handler, like this:
 
