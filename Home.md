@@ -158,7 +158,7 @@ For each octave this are the ranges:
 
 For machines not supporting XBEEP, DRC compiler will replace XBEEP with BEEP.
 
-### Function 6: XSPLITSCREEN <mode>
+### Function 6: XSPLITSCR <mode>
 
 For machines supporting split screen (currently Amstrad CPC and Commodore 64), this condact allows defining which mode will be used. Please notice the <mode> value has nothing to do with specific video modes in the target machine, but for a given configuration of modes. This is what mode means for each machine:
 
@@ -196,7 +196,7 @@ To use this split mode please have this in mind:
 
 Hiding the screen cannot be done while saving/loading cause save/load are native to the C64 interpreter, so there is nothing you can do to avoid the way it looks, except clearing the picture or loading a blank picture when saving.
 
- + In C64, the loading/saving time is sometimes too long, and the split screen code gets desychronized. So it's highly recommended to use XSPLITSCREEN just after save/load to ensure the synchronization works fine.
+ + In C64, the loading/saving time is sometimes too long, and the split screen code gets desychronized. So it's highly recommended to use XSPLITSCR just after save/load to ensure the synchronization works fine.
 
 ### Function 7: XUNDONE 
 
