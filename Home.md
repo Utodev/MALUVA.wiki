@@ -1,3 +1,6 @@
+DAAD Ready main page is https://www.ngpaws.com/daadready/
+
+
 Maluva is a DAAD extension which can be loaded so DAAD has new features not included in the original interpreters. Maluva supports different features, and most of them are supported by all the 8 bit targets DAAD supports. In some cases, a specific feature is not suported by Maluva for a given target, cause that target already supported that feature natively.
 
 ## Table of contents
